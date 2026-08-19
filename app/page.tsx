@@ -27,7 +27,7 @@ export default function HomePage() {
             <SectionHeading
               eyebrow="What We Do"
               title="Digital Services That Drive Results"
-              subtitle="Everything your business needs to succeed online — from Google rankings to social media presence."
+              subtitle="Everything your business needs to grow — from Google rankings and social media to GST, ITR, and CA compliance support."
             />
           </Reveal>
           <StaggerContainer className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">

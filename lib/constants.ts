@@ -2,7 +2,7 @@ export const SITE = {
   name: "AR Business Solutions",
   tagline: "Grow Your Business Online",
   description:
-    "AR Business Solutions helps local Indian businesses grow with SEO, website development, social media management, Google Business profiles, and complete digital marketing.",
+    "AR Business Solutions helps local Indian businesses grow with SEO, website development, social media management, Google Business profiles, ITR filing, GST registration, and complete digital + CA compliance support.",
   url: "https://arbusinessolutions.in",
   locale: "en_IN",
 } as const;
@@ -24,6 +24,9 @@ export const MARQUEE_ITEMS = [
   "Website Development",
   "Google Business",
   "Social Media",
+  "ITR Filing",
+  "GST Registration",
+  "CA Compliance",
   "Local SEO",
   "Digital Marketing",
   "Content Strategy",
@@ -80,6 +83,30 @@ export const SERVICES = [
       "End-to-end digital solutions — from strategy to execution — for complete online growth.",
     icon: "chart",
     href: "/services/digital-marketing",
+  },
+  {
+    slug: "itr-filing",
+    title: "ITR Filing Services",
+    shortDescription:
+      "Accurate and timely income tax return filing for salaried professionals, freelancers, and business owners.",
+    icon: "file-text",
+    href: "/services/itr-filing",
+  },
+  {
+    slug: "gst-registration",
+    title: "GST Registration & Filing",
+    shortDescription:
+      "Hassle-free GST registration, return filing, and compliance support for new and growing businesses.",
+    icon: "receipt",
+    href: "/services/gst-registration",
+  },
+  {
+    slug: "ca-compliance",
+    title: "Business CA Compliance",
+    shortDescription:
+      "End-to-end CA support for business registrations, ROC filings, bookkeeping, and statutory compliance.",
+    icon: "briefcase",
+    href: "/services/ca-compliance",
   },
 ] as const;
 

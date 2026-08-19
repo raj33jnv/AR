@@ -9,6 +9,9 @@ const SERVICE_SLUGS = [
   "social-media",
   "google-business",
   "digital-marketing",
+  "itr-filing",
+  "gst-registration",
+  "ca-compliance",
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {

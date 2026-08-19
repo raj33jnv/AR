@@ -291,4 +291,175 @@ export const SERVICE_DETAILS: Record<string, ServiceDetail> = {
       },
     ],
   },
+  "itr-filing": {
+    slug: "itr-filing",
+    title: "ITR Filing Services",
+    headline: "Stress-Free Income Tax Return Filing with Expert Guidance",
+    description:
+      "We help salaried professionals, freelancers, and business owners file accurate ITR on time. From document review to deduction checks and final filing, our team ensures smooth, compliant submissions.",
+    benefits: [
+      {
+        title: "Accurate Filing",
+        description: "Minimize errors and notices with expert review before submission.",
+      },
+      {
+        title: "Maximum Eligible Deductions",
+        description: "Claim deductions and exemptions you are legally entitled to.",
+      },
+      {
+        title: "On-Time Compliance",
+        description: "Never miss deadlines with timely reminders and filing support.",
+      },
+      {
+        title: "Post-Filing Assistance",
+        description: "Support for verification, intimation checks, and basic notice handling.",
+      },
+    ],
+    includes: [
+      "ITR type selection (ITR-1/2/3/4 guidance)",
+      "Income and deduction review",
+      "Tax computation and optimization",
+      "Return preparation and filing",
+      "E-verification assistance",
+      "Advance tax/self-assessment tax guidance",
+      "Basic notice response support",
+    ],
+    process: [
+      { step: 1, title: "Collect", description: "Gather PAN, AIS, Form 16/26AS, and income records." },
+      { step: 2, title: "Review", description: "Verify income heads, deductions, and tax liability." },
+      { step: 3, title: "File", description: "Prepare and submit your ITR accurately before deadline." },
+      { step: 4, title: "Confirm", description: "Complete e-verification and share filing acknowledgment." },
+    ],
+    faqs: [
+      {
+        question: "Who should file an ITR?",
+        answer:
+          "Salaried individuals, freelancers, business owners, and anyone with taxable income or specific compliance requirements should file ITR.",
+      },
+      {
+        question: "Can you help if I missed last year's filing?",
+        answer:
+          "Yes, we assist with belated or updated returns based on the latest applicable income tax rules.",
+      },
+      {
+        question: "Do you support freelancers and consultants?",
+        answer:
+          "Absolutely. We handle ITR filing for freelancers, consultants, and professionals with business or professional income.",
+      },
+    ],
+  },
+  "gst-registration": {
+    slug: "gst-registration",
+    title: "GST Registration & Filing",
+    headline: "Complete GST Setup and Return Filing for Your Business",
+    description:
+      "From new GST registration to monthly or quarterly return filing, we handle the full compliance workflow so you can run your business confidently without tax-related confusion.",
+    benefits: [
+      {
+        title: "Quick Registration",
+        description: "Get GSTIN with proper documentation and application support.",
+      },
+      {
+        title: "Error-Free Returns",
+        description: "Accurate GSTR filing reduces penalties and mismatch issues.",
+      },
+      {
+        title: "Compliance Tracking",
+        description: "Never miss due dates with planned filing schedules and reminders.",
+      },
+      {
+        title: "Practical Support",
+        description: "Get clear advice on invoicing, input credit, and GST basics.",
+      },
+    ],
+    includes: [
+      "GST registration application support",
+      "Document checklist and validation",
+      "GSTR-1 and GSTR-3B filing",
+      "Quarterly/annual GST compliance support",
+      "Basic reconciliation guidance",
+      "Late filing and penalty minimization guidance",
+      "GST profile amendment support",
+    ],
+    process: [
+      { step: 1, title: "Assess", description: "Check GST applicability and business category." },
+      { step: 2, title: "Register", description: "Prepare documents and submit GST application." },
+      { step: 3, title: "File", description: "Prepare and submit periodic GST returns on schedule." },
+      { step: 4, title: "Maintain", description: "Track compliance, amendments, and annual requirements." },
+    ],
+    faqs: [
+      {
+        question: "When is GST registration mandatory?",
+        answer:
+          "GST registration is mandatory when turnover crosses threshold limits or for specific business types like interstate supply and e-commerce sellers.",
+      },
+      {
+        question: "Do you only do registration or monthly filing too?",
+        answer:
+          "We provide both. You can start with GST registration and continue with monthly or quarterly return filing support.",
+      },
+      {
+        question: "Can you handle pending GST filings?",
+        answer:
+          "Yes, we can help clear pending returns and guide you on applicable late fees and compliance recovery steps.",
+      },
+    ],
+  },
+  "ca-compliance": {
+    slug: "ca-compliance",
+    title: "Business CA Compliance",
+    headline: "Reliable CA Support for End-to-End Business Compliance",
+    description:
+      "We provide practical CA-backed support for business registrations, statutory filings, bookkeeping coordination, and routine compliance tasks so your business remains legally and financially organized.",
+    benefits: [
+      {
+        title: "Single Compliance Partner",
+        description: "Get one team for recurring CA and statutory business tasks.",
+      },
+      {
+        title: "Reduced Risk",
+        description: "Stay compliant with due-date tracking and documentation discipline.",
+      },
+      {
+        title: "Business Clarity",
+        description: "Understand your compliance obligations in simple language.",
+      },
+      {
+        title: "Scalable Support",
+        description: "Services adapt as your business grows from startup to expansion.",
+      },
+    ],
+    includes: [
+      "Business registration guidance (proprietorship/firm/company basics)",
+      "ROC and annual filing support (as applicable)",
+      "Basic bookkeeping and compliance coordination",
+      "TDS/TCS compliance guidance",
+      "Year-end compliance planning",
+      "Documentation and statutory checklist management",
+      "Liaison support for routine compliance matters",
+    ],
+    process: [
+      { step: 1, title: "Evaluate", description: "Review business structure and compliance obligations." },
+      { step: 2, title: "Plan", description: "Create a filing calendar and documentation workflow." },
+      { step: 3, title: "Execute", description: "Complete periodic filings and statutory tasks on time." },
+      { step: 4, title: "Review", description: "Monitor compliance status and improve financial discipline." },
+    ],
+    faqs: [
+      {
+        question: "Is this only for companies?",
+        answer:
+          "No. We support proprietors, partnerships, LLPs, and private limited companies based on applicable compliance requirements.",
+      },
+      {
+        question: "Can you help with ongoing monthly compliance?",
+        answer:
+          "Yes, we offer recurring support plans for regular filings, tracking, and documentation follow-ups.",
+      },
+      {
+        question: "Do you assist with startup registrations too?",
+        answer:
+          "Yes, we guide new businesses on registration choices and initial compliance setup.",
+      },
+    ],
+  },
 };

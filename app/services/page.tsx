@@ -8,7 +8,7 @@ import { SERVICES, CONTACT } from "@/lib/constants";
 export const metadata: Metadata = {
   title: "Our Services",
   description:
-    "Explore AR Business Solutions services: SEO, website development, social media management, Google Business profiles, and complete digital marketing for Indian businesses.",
+    "Explore AR Business Solutions services: SEO, website development, social media management, Google Business profile management, ITR filing, GST registration, and business CA compliance support.",
 };
 
 export default function ServicesPage() {
@@ -17,7 +17,7 @@ export default function ServicesPage() {
       <PageHeader
         eyebrow="Services"
         title="Our Services"
-        description="Comprehensive digital solutions to help your local business grow online. From SEO to social media, we handle it all."
+        description="Complete business growth and compliance solutions. From digital marketing to ITR filing, GST registration, and CA support, we handle it all."
       />
 
       <section className="section-padding">

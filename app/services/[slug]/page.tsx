@@ -20,6 +20,9 @@ const SLUGS = [
   "social-media",
   "google-business",
   "digital-marketing",
+  "itr-filing",
+  "gst-registration",
+  "ca-compliance",
 ] as const;
 
 export function generateStaticParams() {
