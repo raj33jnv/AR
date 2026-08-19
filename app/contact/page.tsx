@@ -26,7 +26,7 @@ export default function ContactPage() {
               href={CONTACT.phoneHref}
               className="card-hover gradient-border group flex items-center gap-4 p-6"
             >
-              <span className="flex h-14 w-14 items-center justify-center rounded-2xl bg-blue-600 text-2xl text-white shadow-md shadow-blue-600/15 transition-transform group-hover:scale-105">
+              <span className="flex h-14 w-14 items-center justify-center rounded-2xl bg-accent text-2xl text-white shadow-md shadow-accent/15 transition-transform group-hover:scale-105">
                 📞
               </span>
               <div>
@@ -38,7 +38,7 @@ export default function ContactPage() {
               href={CONTACT.emailHref}
               className="card-hover gradient-border group flex items-center gap-4 p-6"
             >
-              <span className="flex h-14 w-14 items-center justify-center rounded-2xl bg-blue-600 text-2xl text-white shadow-md shadow-blue-600/15 transition-transform group-hover:scale-105">
+              <span className="flex h-14 w-14 items-center justify-center rounded-2xl bg-accent text-2xl text-white shadow-md shadow-accent/15 transition-transform group-hover:scale-105">
                 ✉️
               </span>
               <div>

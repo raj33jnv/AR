@@ -17,21 +17,18 @@ function applyTheme(theme: Theme) {
 }
 
 export function ThemeProvider({ children }: { children: React.ReactNode }) {
-  const [theme, setTheme] = useState<Theme>("light");
+  const [theme, setTheme] = useState<Theme>(() => {
+    if (typeof window === "undefined") return "light";
+    const stored = localStorage.getItem("theme");
+    return stored === "dark" ? "dark" : "light";
+  });
 
   useEffect(() => {
-    const stored = localStorage.getItem("theme");
-    const initial: Theme = stored === "dark" ? "dark" : "light";
-    setTheme(initial);
-    applyTheme(initial);
-  }, []);
+    applyTheme(theme);
+  }, [theme]);
 
   function toggleTheme() {
-    setTheme((current) => {
-      const next: Theme = current === "light" ? "dark" : "light";
-      applyTheme(next);
-      return next;
-    });
+    setTheme((current) => (current === "light" ? "dark" : "light"));
   }
 
   return <ThemeContext.Provider value={{ theme, toggleTheme }}>{children}</ThemeContext.Provider>;

@@ -86,7 +86,7 @@ export default function AboutPage() {
           <div className="mx-auto grid max-w-3xl gap-8 sm:grid-cols-2">
             {TEAM.map((member) => (
               <div key={member.name} className="card-hover gradient-border p-7 text-center">
-                <div className="mx-auto mb-5 flex h-20 w-20 items-center justify-center rounded-2xl bg-blue-600 font-display text-2xl font-extrabold text-white shadow-md shadow-blue-600/20">
+                <div className="mx-auto mb-5 flex h-20 w-20 items-center justify-center rounded-2xl bg-accent font-display text-2xl font-extrabold text-white shadow-md shadow-accent/20">
                   {member.name.charAt(0)}
                 </div>
                 <h3 className="font-bold text-foreground">{member.name}</h3>

@@ -14,7 +14,7 @@ export default function TestimonialCard({ quote, name, business, city }: Testimo
 
   return (
     <div className="card-hover gradient-border shine group relative flex h-full flex-col overflow-hidden p-8">
-      <div className="absolute -right-4 -top-4 h-24 w-24 rounded-full bg-blue-500/10 blur-2xl transition-opacity group-hover:opacity-150" />
+      <div className="absolute -right-4 -top-4 h-24 w-24 rounded-full bg-accent-light/10 blur-2xl transition-opacity group-hover:opacity-150" />
 
       <svg className="absolute right-8 top-8 h-12 w-12 text-accent/[0.07]" viewBox="0 0 24 24" fill="currentColor">
         <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" />
@@ -33,7 +33,7 @@ export default function TestimonialCard({ quote, name, business, city }: Testimo
       </blockquote>
 
       <div className="relative mt-8 flex items-center gap-4 border-t border-border pt-6">
-        <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-blue-600 font-display text-sm font-extrabold text-white shadow-md shadow-blue-600/15">
+        <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-accent font-display text-sm font-extrabold text-white shadow-md shadow-accent/15">
           {initials}
         </div>
         <div>

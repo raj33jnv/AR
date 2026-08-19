@@ -27,14 +27,14 @@ export default function PricingCard({
     <div
       className={`card-hover relative flex flex-col overflow-hidden rounded-2xl p-7 ${
         highlighted
-          ? "scale-[1.02] bg-primary text-white shadow-2xl shadow-blue-900/25 ring-2 ring-blue-500/40"
+          ? "scale-[1.02] bg-primary text-white shadow-2xl shadow-accent/25 ring-2 ring-accent-light/40"
           : "gradient-border bg-card"
       }`}
     >
       {highlighted && (
         <>
-          <div className="absolute inset-0 bg-blue-600/5" />
-          <span className="relative mb-4 inline-block w-fit rounded-full bg-blue-600 px-4 py-1 text-xs font-bold uppercase tracking-wider text-white">
+          <div className="absolute inset-0 bg-accent/5" />
+          <span className="relative mb-4 inline-block w-fit rounded-full bg-accent px-4 py-1 text-xs font-bold uppercase tracking-wider text-white">
             Most Popular
           </span>
         </>
@@ -45,7 +45,9 @@ export default function PricingCard({
         {discount && (
           <span
             className={`mt-3 inline-block rounded-full px-2.5 py-0.5 text-[11px] font-bold uppercase tracking-wide ${
-              highlighted ? "bg-blue-500/20 text-blue-200 ring-1 ring-blue-400/30" : "bg-accent/10 text-accent"
+              highlighted
+                ? "bg-accent-light/20 text-accent-muted ring-1 ring-accent-light/30"
+                : "bg-accent/10 text-accent"
             }`}
           >
             {discount}
@@ -65,7 +67,7 @@ export default function PricingCard({
         <p className={`mt-3 text-sm leading-relaxed ${highlighted ? "text-slate-300" : "text-muted"}`}>
           {description}
         </p>
-        <p className={`mt-1 text-xs font-medium ${highlighted ? "text-blue-300/80" : "text-accent"}`}>
+        <p className={`mt-1 text-xs font-medium ${highlighted ? "text-accent-light/80" : "text-accent"}`}>
           Billed annually
         </p>
 

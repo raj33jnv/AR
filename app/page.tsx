@@ -54,7 +54,7 @@ export default function HomePage() {
 
       <section className="section-padding relative overflow-hidden bg-primary noise-overlay">
         <div className="absolute inset-0 grid-pattern opacity-20" />
-        <div className="absolute -right-40 top-0 h-96 w-96 rounded-full bg-blue-600/8 blur-[120px]" />
+        <div className="absolute -right-40 top-0 h-96 w-96 rounded-full bg-accent/8 blur-[120px]" />
         <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <Reveal>
             <SectionHeading
@@ -68,7 +68,7 @@ export default function HomePage() {
             {DIFFERENTIATORS.map((item, i) => (
               <StaggerItem key={item.title}>
                 <div className="glass shine card-hover group h-full rounded-2xl p-7">
-                  <span className="mb-5 flex h-14 w-14 items-center justify-center rounded-2xl bg-blue-500/10 text-2xl ring-1 ring-blue-500/15 transition-transform group-hover:scale-110">
+                  <span className="mb-5 flex h-14 w-14 items-center justify-center rounded-2xl bg-accent-light/10 text-2xl ring-1 ring-accent-light/15 transition-transform group-hover:scale-110">
                     {DIFF_ICONS[i]}
                   </span>
                   <h3 className="font-display mb-2 text-lg text-white">{item.title}</h3>
@@ -95,7 +95,7 @@ export default function HomePage() {
               {PROCESS_STEPS.map((step) => (
                 <StaggerItem key={step.step}>
                   <div className="relative text-center">
-                    <span className="relative z-10 mx-auto mb-6 flex h-20 w-20 items-center justify-center rounded-2xl bg-blue-600 font-display text-2xl text-white shadow-lg shadow-blue-600/20 ring-4 ring-background">
+                    <span className="relative z-10 mx-auto mb-6 flex h-20 w-20 items-center justify-center rounded-2xl bg-accent font-display text-2xl text-white shadow-lg shadow-accent/20 ring-4 ring-background">
                       {step.step}
                     </span>
                     <h3 className="font-display mb-2 text-xl text-foreground">{step.title}</h3>

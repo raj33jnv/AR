@@ -29,11 +29,11 @@ export default function FeaturedWork() {
             <StaggerItem key={study.slug}>
               <Link
                 href={`/portfolio/${study.slug}`}
-                className="group relative flex h-full flex-col overflow-hidden rounded-2xl bg-primary p-6 text-white transition-all duration-500 hover:-translate-y-1 hover:shadow-2xl hover:shadow-blue-900/30"
+                className="group relative flex h-full flex-col overflow-hidden rounded-2xl bg-primary p-6 text-white transition-all duration-500 hover:-translate-y-1 hover:shadow-2xl hover:shadow-accent/30"
               >
-                <div className="absolute inset-0 bg-blue-600/10 opacity-0 transition-opacity duration-500 group-hover:opacity-100" />
+                <div className="absolute inset-0 bg-accent/10 opacity-0 transition-opacity duration-500 group-hover:opacity-100" />
                 <div className="relative">
-                  <span className="mb-4 inline-block rounded-full bg-white/10 px-3 py-1 text-xs font-semibold text-blue-200">
+                  <span className="mb-4 inline-block rounded-full bg-white/10 px-3 py-1 text-xs font-semibold text-accent-light">
                     {study.industry}
                   </span>
                   <h3 className="mb-2 text-lg font-bold leading-snug">{study.client}</h3>
@@ -42,7 +42,7 @@ export default function FeaturedWork() {
                     {study.results.slice(0, 2).map((r) => (
                       <div key={r.metric}>
                         <p className="text-[10px] uppercase tracking-wider text-slate-500">{r.metric}</p>
-                        <p className="text-sm font-bold text-blue-300">{r.value}</p>
+                        <p className="text-sm font-bold text-accent-light">{r.value}</p>
                       </div>
                     ))}
                   </div>

@@ -25,8 +25,8 @@ export default function HomeHero() {
           >
             <div className="eyebrow eyebrow-light mb-8">
               <span className="relative flex h-2 w-2">
-                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-blue-400 opacity-60" />
-                <span className="relative inline-flex h-2 w-2 rounded-full bg-blue-400" />
+                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-accent-light opacity-60" />
+                <span className="relative inline-flex h-2 w-2 rounded-full bg-accent-light" />
               </span>
               #1 Digital Partner · Ahmedabad
             </div>
@@ -84,7 +84,7 @@ export default function HomeHero() {
           >
             <div className="animate-float">
               <div className="relative">
-                <div className="absolute -inset-4 rounded-3xl bg-blue-600/15 blur-2xl" />
+                <div className="absolute -inset-4 rounded-3xl bg-accent/15 blur-2xl" />
                 <div className="glass relative overflow-hidden rounded-2xl p-1 shadow-2xl shadow-black/40">
                   <div className="rounded-xl bg-primary-light/95 p-6 sm:p-7">
                     <div className="mb-6 flex items-start justify-between gap-3">
@@ -93,14 +93,14 @@ export default function HomeHero() {
                         <p className="font-display mt-1 text-xl text-white">Growth Analytics</p>
                       </div>
                       <div className="flex flex-shrink-0 flex-col items-end gap-2">
-                        <span className="rounded-full bg-blue-500/15 px-3 py-1.5 text-xs font-semibold text-blue-300 ring-1 ring-blue-500/25">
+                        <span className="rounded-full bg-accent-light/15 px-3 py-1.5 text-xs font-semibold text-accent-muted ring-1 ring-accent-light/25">
                           ↑ 247%
                         </span>
                         <div className="flex gap-2">
                           <span className="rounded-lg bg-white/[0.06] px-2.5 py-1.5 text-[10px] font-medium text-slate-300 ring-1 ring-white/10">
                             GMB ★ 4.9
                           </span>
-                          <span className="rounded-lg bg-blue-500/10 px-2.5 py-1.5 text-[10px] font-semibold text-blue-300 ring-1 ring-blue-500/20">
+                          <span className="rounded-lg bg-accent-light/10 px-2.5 py-1.5 text-[10px] font-semibold text-accent-muted ring-1 ring-accent-light/20">
                             +18 Leads
                           </span>
                         </div>
@@ -118,7 +118,7 @@ export default function HomeHero() {
                         {[40, 55, 45, 70, 60, 85, 75, 95, 88, 100].map((h, i) => (
                           <div
                             key={i}
-                            className="bar-animate flex-1 rounded-t-md bg-gradient-to-t from-blue-600 to-blue-400"
+                            className="bar-animate flex-1 rounded-t-md bg-gradient-to-t from-accent to-accent-light"
                             style={{
                               height: `${h * 0.85}px`,
                               animationDelay: `${i * 0.08}s`,
@@ -129,8 +129,8 @@ export default function HomeHero() {
                       <p className="text-label text-slate-500">Organic traffic · 10 months</p>
                     </div>
 
-                    <div className="mt-4 flex items-center gap-3 rounded-xl bg-blue-500/10 p-3.5 ring-1 ring-white/10">
-                      <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-blue-600 text-sm font-semibold text-white">
+                    <div className="mt-4 flex items-center gap-3 rounded-xl bg-accent-light/10 p-3.5 ring-1 ring-white/10">
+                      <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-accent text-sm font-semibold text-white">
                         ✓
                       </div>
                       <div>

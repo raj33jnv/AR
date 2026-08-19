@@ -57,7 +57,7 @@ export default function ServiceCard({ title, description, icon, href }: ServiceC
       href={href}
       className="group shine card-hover gradient-border relative flex h-full flex-col overflow-hidden p-7 sm:p-8"
     >
-      <div className="relative mb-6 flex h-14 w-14 items-center justify-center rounded-2xl bg-accent/10 text-accent ring-1 ring-accent/20 transition-all duration-500 group-hover:bg-blue-600 group-hover:text-white group-hover:shadow-md group-hover:shadow-blue-600/20">
+      <div className="relative mb-6 flex h-14 w-14 items-center justify-center rounded-2xl bg-accent/10 text-accent ring-1 ring-accent/20 transition-all duration-500 group-hover:bg-accent group-hover:text-white group-hover:shadow-md group-hover:shadow-accent/20">
         {ICONS[icon]}
       </div>
       <h3 className="font-display relative mb-3 text-xl font-semibold text-foreground transition-colors group-hover:text-accent">
