@@ -1,69 +1,141 @@
-import Image from "next/image";
+import Link from "next/link";
+import ServiceCard from "@/components/ServiceCard";
+import TestimonialCard from "@/components/TestimonialCard";
+import CTABanner from "@/components/CTABanner";
+import HomeHero from "@/components/HomeHero";
+import Marquee from "@/components/Marquee";
+import StatsShowcase from "@/components/StatsShowcase";
+import FeaturedWork from "@/components/FeaturedWork";
+import PricingPreview from "@/components/PricingPreview";
+import Reveal, { StaggerContainer, StaggerItem } from "@/components/Reveal";
+import SectionHeading from "@/components/SectionHeading";
+import { SERVICES, DIFFERENTIATORS, PROCESS_STEPS, TESTIMONIALS } from "@/lib/constants";
 
-export default function Home() {
+const DIFF_ICONS = ["🎯", "🔗", "📊", "💎"];
+
+export default function HomePage() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              page.tsx
-            </code>{" "}
-            file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
+    <>
+      <HomeHero />
+      <Marquee />
+      <StatsShowcase />
+
+      <section className="section-padding relative">
+        <div className="absolute inset-0 dot-pattern opacity-40" />
+        <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <Reveal>
+            <SectionHeading
+              eyebrow="What We Do"
+              title="Digital Services That Drive Results"
+              subtitle="Everything your business needs to succeed online — from Google rankings to social media presence."
             />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+          </Reveal>
+          <StaggerContainer className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {SERVICES.map((service) => (
+              <StaggerItem key={service.slug}>
+                <ServiceCard
+                  title={service.title}
+                  description={service.shortDescription}
+                  icon={service.icon}
+                  href={service.href}
+                />
+              </StaggerItem>
+            ))}
+          </StaggerContainer>
+          <Reveal className="mt-12 text-center" delay={0.2}>
+            <Link href="/services" className="btn-outline">
+              Explore All Services
+            </Link>
+          </Reveal>
         </div>
-      </main>
-    </div>
+      </section>
+
+      <FeaturedWork />
+
+      <section className="section-padding relative overflow-hidden bg-primary noise-overlay">
+        <div className="absolute inset-0 grid-pattern opacity-20" />
+        <div className="absolute -right-40 top-0 h-96 w-96 rounded-full bg-blue-600/8 blur-[120px]" />
+        <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <Reveal>
+            <SectionHeading
+              eyebrow="Why Us"
+              dark
+              title="Built for Indian Business Growth"
+              subtitle="We partner with local businesses to deliver real, measurable digital results — not vanity metrics."
+            />
+          </Reveal>
+          <StaggerContainer className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+            {DIFFERENTIATORS.map((item, i) => (
+              <StaggerItem key={item.title}>
+                <div className="glass shine card-hover group h-full rounded-2xl p-7">
+                  <span className="mb-5 flex h-14 w-14 items-center justify-center rounded-2xl bg-blue-500/10 text-2xl ring-1 ring-blue-500/15 transition-transform group-hover:scale-110">
+                    {DIFF_ICONS[i]}
+                  </span>
+                  <h3 className="font-display mb-2 text-lg text-white">{item.title}</h3>
+                  <p className="text-body-sm leading-relaxed text-slate-400">{item.description}</p>
+                </div>
+              </StaggerItem>
+            ))}
+          </StaggerContainer>
+        </div>
+      </section>
+
+      <section className="section-padding">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <Reveal>
+            <SectionHeading
+              eyebrow="Our Process"
+              title="How We Work"
+              subtitle="A proven 4-step framework to take your business from invisible to unstoppable."
+            />
+          </Reveal>
+          <div className="relative">
+            <div className="absolute left-8 right-8 top-10 hidden h-px bg-gradient-to-r from-transparent via-accent/40 to-transparent lg:block" />
+            <StaggerContainer className="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
+              {PROCESS_STEPS.map((step) => (
+                <StaggerItem key={step.step}>
+                  <div className="relative text-center">
+                    <span className="relative z-10 mx-auto mb-6 flex h-20 w-20 items-center justify-center rounded-2xl bg-blue-600 font-display text-2xl text-white shadow-lg shadow-blue-600/20 ring-4 ring-background">
+                      {step.step}
+                    </span>
+                    <h3 className="font-display mb-2 text-xl text-foreground">{step.title}</h3>
+                    <p className="text-body-sm text-muted">{step.description}</p>
+                  </div>
+                </StaggerItem>
+              ))}
+            </StaggerContainer>
+          </div>
+        </div>
+      </section>
+
+      <PricingPreview />
+
+      <section className="section-padding relative overflow-hidden">
+        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_rgba(99,102,241,0.08)_0%,_transparent_60%)]" />
+        <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <Reveal>
+            <SectionHeading
+              eyebrow="Testimonials"
+              title="Loved by Local Businesses"
+              subtitle="Real stories from real clients across India."
+            />
+          </Reveal>
+          <StaggerContainer className="grid gap-6 lg:grid-cols-2">
+            {TESTIMONIALS.map((t) => (
+              <StaggerItem key={t.name}>
+                <TestimonialCard
+                  quote={t.quote}
+                  name={t.name}
+                  business={t.business}
+                  city={t.city}
+                />
+              </StaggerItem>
+            ))}
+          </StaggerContainer>
+        </div>
+      </section>
+
+      <CTABanner />
+    </>
   );
 }

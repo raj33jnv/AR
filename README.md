@@ -1,36 +1,131 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# AR Business Solutions — Company Website
+
+Professional, SEO-optimized website for **AR Business Solutions** — a digital agency helping local Indian businesses grow with SEO, website development, social media management, Google Business profiles, and complete digital marketing.
+
+## Tech Stack
+
+- **Next.js 16** (App Router) with TypeScript
+- **Tailwind CSS 4** for styling
+- **Markdown blog** with gray-matter for content
+- Static generation for performance and SEO
 
 ## Getting Started
 
-First, run the development server:
-
 ```bash
+# Install dependencies
+npm install
+
+# Run development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Build & Deploy
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+# Production build
+npm run build
 
-## Learn More
+# Start production server
+npm start
+```
 
-To learn more about Next.js, take a look at the following resources:
+### Deploy to Vercel (Recommended)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+1. Push this project to GitHub
+2. Go to [vercel.com](https://vercel.com) and import the repository
+3. Vercel auto-detects Next.js — click Deploy
+4. Connect your custom domain (e.g., `arbusinessolutions.in`) in Vercel project settings
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Project Structure
 
-## Deploy on Vercel
+```
+app/                  # Pages (App Router)
+components/           # Reusable UI components
+content/blog/         # Blog posts (Markdown with frontmatter)
+lib/                  # Constants, data, SEO helpers
+public/               # Logo, favicon, OG image
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Pages
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+| Page | Route |
+|------|-------|
+| Home | `/` |
+| Services | `/services` |
+| Service Detail | `/services/[slug]` |
+| About | `/about` |
+| Portfolio | `/portfolio` |
+| Case Study | `/portfolio/[slug]` |
+| Pricing | `/pricing` |
+| Blog | `/blog` |
+| Blog Post | `/blog/[slug]` |
+| Contact | `/contact` |
+
+## Updating Content
+
+### Contact Information
+
+Edit [`lib/constants.ts`](lib/constants.ts) — update `CONTACT.phone`, `CONTACT.email`, and `CONTACT.location` in one place. Changes reflect across the entire site (header, footer, contact page, CTAs).
+
+### Services & Pricing
+
+Service definitions and pricing tiers are in [`lib/constants.ts`](lib/constants.ts). Detailed service page content is in [`lib/services-data.ts`](lib/services-data.ts).
+
+### Blog Posts
+
+Add new Markdown files to `content/blog/` with frontmatter:
+
+```markdown
+---
+title: "Your Post Title"
+description: "Short description for SEO"
+date: "2026-03-01"
+category: "SEO Tips"
+readTime: "5 min read"
+---
+
+Your content here...
+```
+
+### Portfolio Case Studies
+
+Edit [`lib/portfolio-data.ts`](lib/portfolio-data.ts) to add or update case studies.
+
+## Go-Live Checklist
+
+Before launching with real business details, replace these placeholders:
+
+- [ ] **Phone number** — update `CONTACT.phone` and `CONTACT.phoneHref` in `lib/constants.ts`
+- [ ] **Email address** — update `CONTACT.email` and `CONTACT.emailHref`
+- [ ] **Business location** — update `CONTACT.location` and `CONTACT.serviceArea`
+- [ ] **Domain** — update `SITE.url` in `lib/constants.ts` to your actual domain
+- [ ] **Social media links** — update `SOCIAL_LINKS` in `lib/constants.ts`
+- [ ] **Pricing** — confirm INR amounts in `PRICING_TIERS`
+- [ ] **Testimonials** — replace placeholder quotes with real client feedback
+- [ ] **Team section** — add real names, photos, and bios
+- [ ] **Google Search Console** — submit sitemap at `yourdomain.com/sitemap.xml`
+- [ ] **Google Business Profile** — create and verify your own business listing
+- [ ] **Google Analytics** — add GA4 tracking code (optional enhancement)
+
+## SEO Features
+
+- Unique metadata per page
+- JSON-LD structured data (Organization, LocalBusiness, Service, FAQPage)
+- Auto-generated `sitemap.xml` and `robots.txt`
+- Open Graph and Twitter card meta tags
+- Mobile-first responsive design with click-to-call
+
+## Scripts
+
+| Command | Description |
+|---------|-------------|
+| `npm run dev` | Start development server |
+| `npm run build` | Production build |
+| `npm start` | Start production server |
+| `npm run lint` | Run ESLint |
+
+## License
+
+Private — AR Business Solutions. All rights reserved.
