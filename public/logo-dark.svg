@@ -1,12 +1,61 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 52" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 950 670" fill="none">
+  <!-- AR Logo - Dark Mode Version -->
+  
+  <!-- Letter A - Brighter Blue for dark backgrounds -->
   <defs>
-    <linearGradient id="logoGradDark" x1="0" y1="0" x2="44" y2="44" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#0066FF"/>
-      <stop offset="1" stop-color="#003D99"/>
+    <linearGradient id="navyADark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0066FF"/>
+      <stop offset="100%" stop-color="#0052CC"/>
     </linearGradient>
+    <filter id="logoDarkGlow">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
   </defs>
-  <rect x="0" y="6" width="44" height="44" rx="12" fill="url(#logoGradDark)"/>
-  <text x="22" y="35" text-anchor="middle" fill="white" font-family="system-ui,sans-serif" font-weight="800" font-size="17">AR</text>
-  <text x="56" y="24" fill="#FFFFFF" font-family="system-ui,sans-serif" font-weight="700" font-size="17" letter-spacing="-0.5">Business</text>
-  <text x="56" y="42" fill="#94A3B8" font-family="system-ui,sans-serif" font-weight="500" font-size="11.5" letter-spacing="0.3">SOLUTIONS</text>
+  
+  <!-- Main A shape - Left triangle with glow -->
+  <g filter="url(#logoDarkGlow)">
+    <path d="M 200 520 L 380 150 L 440 150 L 260 520 Z" fill="url(#navyADark)"/>
+  </g>
+  
+  <!-- A crossbar/middle part -->
+  <path d="M 240 420 L 290 290 L 410 290 L 360 420 Z" fill="#0066FF"/>
+  
+  <!-- Inner A triangle detail -->
+  <path d="M 310 380 L 340 300 L 380 300 L 350 380 Z" fill="#0052CC"/>
+  
+  <!-- Letter R - Lighter for dark mode -->
+  <path d="M 480 150 L 540 150 L 540 520 L 480 520 Z" fill="#94A3B8"/>
+  <path d="M 480 150 L 700 150 C 750 150 770 160 785 190 C 795 215 795 245 780 275 C 765 305 740 320 690 325 L 540 325 L 540 285 L 680 285 C 710 283 725 270 730 250 C 733 235 730 220 720 210 C 710 200 690 195 665 195 L 540 195 L 540 150 Z" fill="#94A3B8"/>
+  
+  <!-- R leg -->
+  <path d="M 660 325 L 790 520 L 720 520 L 600 340 L 540 340 L 540 325 Z" fill="#94A3B8"/>
+  
+  <!-- Swoosh - Brighter Blue with glow -->
+  <g filter="url(#logoDarkGlow)">
+    <path d="M 160 495 Q 380 380 760 325" stroke="#3399FF" stroke-width="32" fill="none" stroke-linecap="round"/>
+  </g>
+  <path d="M 155 505 Q 375 390 755 335" stroke="#66B2FF" stroke-width="18" fill="none" stroke-linecap="round" opacity="0.6"/>
+  
+  <!-- Digital pixel squares -->
+  <!-- Row 1 -->
+  <rect x="820" y="210" width="35" height="35" fill="#3399FF" rx="4"/>
+  <rect x="865" y="230" width="28" height="28" fill="#94A3B8" rx="3"/>
+  <rect x="902" y="245" width="22" height="22" fill="#66B2FF" rx="2"/>
+  
+  <!-- Row 2 -->
+  <rect x="815" y="258" width="32" height="32" fill="#3399FF" rx="3"/>
+  <rect x="856" y="275" width="25" height="25" fill="#94A3B8" rx="3"/>
+  <rect x="890" y="288" width="20" height="20" fill="#66B2FF" rx="2"/>
+  
+  <!-- Text: AR SOLUTIONS - Lighter for dark mode -->
+  <text x="40" y="620" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="95" fill="#3399FF" letter-spacing="8">AR</text>
+  <text x="300" y="620" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="95" fill="#F8FAFC" letter-spacing="6">SOLUTIONS</text>
+  
+  <!-- Tagline under logo -->
+  <line x1="75" y="655" x2="900" y2="655" stroke="#475569" stroke-width="2"/>
+  <text x="200" y="645" font-family="Arial, sans-serif" font-weight="500" font-size="18" fill="#94A3B8" letter-spacing="3">SMART SOLUTIONS. REAL RESULTS.</text>
 </svg>
