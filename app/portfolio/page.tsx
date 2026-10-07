@@ -7,7 +7,7 @@ import { CASE_STUDIES } from "@/lib/portfolio-data";
 export const metadata: Metadata = {
   title: "Portfolio",
   description:
-    "See how AR Business Solutions has helped local Indian businesses grow with SEO, websites, and digital marketing.",
+    "See how AshvaGrow has helped Indian businesses grow with SEO, websites, and digital marketing.",
 };
 
 export default function PortfolioPage() {
@@ -15,20 +15,20 @@ export default function PortfolioPage() {
     <>
       <PageHeader
         eyebrow="Our Work"
-        title="Portfolio & Case Studies"
-        description="Real results for real businesses. Explore our work and see what's possible for your business."
+        title="Work That Speaks for Itself"
+        description="Real businesses, real numbers. See what we did for them — and what we can do for you."
       />
 
       <section className="section-padding">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="grid gap-8 sm:grid-cols-2">
+          <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
             {CASE_STUDIES.map((study) => (
               <Link
                 key={study.slug}
                 href={`/portfolio/${study.slug}`}
                 className="group card-hover gradient-border flex flex-col overflow-hidden"
               >
-                <div className="h-2 bg-gradient-to-r from-accent to-accent-light" />
+                <div className="h-1.5 bg-gradient-to-r from-accent-light to-accent-secondary" />
                 <div className="flex flex-1 flex-col p-7">
                   <div className="mb-4 flex items-center gap-2">
                     <span className="rounded-full bg-accent/10 px-3 py-1 text-xs font-semibold text-accent">

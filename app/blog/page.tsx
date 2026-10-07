@@ -7,7 +7,7 @@ import { getAllPosts } from "@/lib/blog";
 export const metadata: Metadata = {
   title: "Blog",
   description:
-    "SEO tips, social media guides, and digital marketing insights for Indian businesses from AR Business Solutions.",
+    "SEO tips, social media guides, and digital marketing insights for Indian businesses from AshvaGrow.",
 };
 
 export default function BlogPage() {
@@ -16,9 +16,9 @@ export default function BlogPage() {
   return (
     <>
       <PageHeader
-        eyebrow="Insights"
+        eyebrow="Tips & Guides"
         title="Blog & Resources"
-        description="Practical digital marketing tips and guides to help your local business grow online."
+        description="Practical tips to grow your business online — written in simple language, for busy business owners."
       />
 
       <section className="section-padding">
@@ -30,8 +30,9 @@ export default function BlogPage() {
                 href={`/blog/${post.slug}`}
                 className="group card-hover gradient-border flex flex-col overflow-hidden"
               >
-                <div className="flex h-32 items-end bg-gradient-to-br from-primary to-primary-light p-5">
-                  <span className="rounded-full bg-accent/20 px-3 py-1 text-xs font-semibold text-accent-light">
+                <div className="mesh-bg relative flex h-32 items-end p-5">
+                  <div className="absolute inset-0 grid-pattern" />
+                  <span className="relative rounded-full bg-accent-light/15 px-3 py-1 text-xs font-semibold text-accent-secondary ring-1 ring-accent-light/25">
                     {post.category}
                   </span>
                 </div>

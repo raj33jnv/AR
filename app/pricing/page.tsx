@@ -4,44 +4,49 @@ import CTABanner from "@/components/CTABanner";
 import PricingCard from "@/components/PricingCard";
 import FAQ from "@/components/FAQ";
 import SectionHeading from "@/components/SectionHeading";
-import { PRICING_TIERS, CONTACT } from "@/lib/constants";
+import { PRICING_TIERS, CONTACT, getEmailComposeUrl } from "@/lib/constants";
 
 export const metadata: Metadata = {
   title: "Pricing",
   description:
-    "Annual digital marketing packages for Indian businesses. Starter, Growth, and Premium yearly plans for SEO, websites, and social media.",
+    "Simple pricing for Indian businesses — Starter and Growth yearly plans, plus fully custom plans. Get a quotation on WhatsApp or email.",
 };
 
 const PRICING_FAQS = [
   {
-    question: "Are there any setup fees?",
+    question: "Is there any extra setup fee?",
     answer:
-      "Starter and Growth plans have no setup fees. Premium plans may include a one-time setup fee for custom website development, which we'll discuss during consultation.",
+      "No. Starter and Growth prices are all-inclusive. If your requirement needs something extra (like a very large website), we'll tell you the exact cost before you pay anything.",
   },
   {
-    question: "What is the minimum contract period?",
+    question: "How does the Custom Plan work?",
     answer:
-      "All plans are billed annually on a 12-month contract. This gives enough time to implement strategies and see meaningful SEO and marketing results.",
+      "Simple — message us on WhatsApp or email with what you need: which services, your goals, your budget. We'll send you a clear quotation within 24 hours. Asking costs nothing, and there's no pressure.",
   },
   {
-    question: "Can I upgrade or downgrade my plan?",
+    question: "Why are Starter and Growth yearly plans?",
     answer:
-      "Yes. You can change your plan at any time. Upgrades take effect immediately with a prorated adjustment; downgrades apply from your next annual renewal.",
+      "Because real results on Google take a few months of steady work. A yearly plan keeps the work consistent — and it costs you much less than paying month to month.",
+  },
+  {
+    question: "Can I change my plan later?",
+    answer:
+      "Yes, anytime. If you upgrade, you pay only the difference. If you want to come down, the change applies from your next renewal.",
   },
   {
     question: "Can I pay in instalments?",
     answer:
-      "Yes. We offer quarterly or half-yearly payment options for annual plans. Contact us to discuss a payment schedule that works for your business.",
+      "Yes. You can pay every 3 months or every 6 months instead of all at once. Just tell us what suits your budget.",
   },
   {
-    question: "What payment methods do you accept?",
+    question: "How can I pay? Will I get a bill?",
     answer:
-      "We accept UPI, bank transfer, and all major credit/debit cards. Invoices are provided for all payments.",
+      "UPI, bank transfer (NEFT/IMPS), and all major cards. Yes — you get a proper invoice for every payment.",
   },
   {
-    question: "What's not included in these packages?",
+    question: "Is anything NOT included in these prices?",
     answer:
-      "Ad spend (Google Ads, Facebook Ads budget), domain registration, premium stock photos, and third-party tool subscriptions are not included. We'll clearly outline any additional costs upfront.",
+      "The ad budget you give to Google or Facebook, your domain name (around ₹1,000/year), and any paid tools are separate. We always tell you about any extra cost before it happens — no surprises.",
   },
 ];
 
@@ -50,8 +55,8 @@ export default function PricingPage() {
     <>
       <PageHeader
         eyebrow="Pricing"
-        title="Simple, Transparent Pricing"
-        description="Annual packages designed for Indian businesses at every stage. Pay once per year — no hidden fees."
+        title="Simple Plans, Clear Prices"
+        description="Yearly packages for every budget. Pay once or in instalments — proper bills, no hidden charges."
       />
 
       <section className="section-padding">
@@ -68,15 +73,16 @@ export default function PricingPage() {
                 description={tier.description}
                 features={tier.features}
                 highlighted={tier.highlighted}
+                custom={tier.custom}
                 cta={tier.cta}
               />
             ))}
           </div>
 
           <div className="mt-14 gradient-border rounded-2xl p-8 text-center sm:p-10">
-            <h2 className="text-xl font-bold text-foreground sm:text-2xl">Need a Custom Solution?</h2>
+            <h2 className="text-xl font-bold text-foreground sm:text-2xl">Want Something Different?</h2>
             <p className="mt-2 text-muted">
-              Every business is unique. Contact us for a tailored quote based on your specific needs.
+              Every business is different. Tell us what you need and we&apos;ll make a plan that fits your budget.
             </p>
             <p className="mt-4 text-sm text-muted">
               Call{" "}
@@ -84,7 +90,12 @@ export default function PricingPage() {
                 {CONTACT.phone}
               </a>{" "}
               or email{" "}
-              <a href={CONTACT.emailHref} className="font-semibold text-accent hover:underline">
+              <a
+                href={getEmailComposeUrl("Custom plan quotation")}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-semibold text-accent hover:underline"
+              >
                 {CONTACT.email}
               </a>
             </p>

@@ -1,6 +1,6 @@
 "use client";
 
-import { motion, useInView } from "framer-motion";
+import { motion, useInView, useReducedMotion } from "framer-motion";
 import { useRef, type ReactNode } from "react";
 
 type RevealProps = {
@@ -12,10 +12,10 @@ type RevealProps = {
 };
 
 const offsets = {
-  up: { y: 48, x: 0 },
-  down: { y: -48, x: 0 },
-  left: { x: 48, y: 0 },
-  right: { x: -48, y: 0 },
+  up: { y: 40, x: 0 },
+  down: { y: -40, x: 0 },
+  left: { x: 40, y: 0 },
+  right: { x: -40, y: 0 },
   none: { x: 0, y: 0 },
 };
 
@@ -28,7 +28,8 @@ export default function Reveal({
 }: RevealProps) {
   const ref = useRef(null);
   const inView = useInView(ref, { once: true, margin: "-80px" });
-  const offset = offsets[direction];
+  const reduceMotion = useReducedMotion();
+  const offset = reduceMotion ? offsets.none : offsets[direction];
 
   return (
     <motion.div
@@ -72,11 +73,13 @@ export function StaggerContainer({
 }
 
 export function StaggerItem({ children, className = "" }: { children: ReactNode; className?: string }) {
+  const reduceMotion = useReducedMotion();
+
   return (
     <motion.div
       className={className}
       variants={{
-        hidden: { opacity: 0, y: 32 },
+        hidden: { opacity: 0, y: reduceMotion ? 0 : 28 },
         visible: {
           opacity: 1,
           y: 0,

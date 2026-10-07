@@ -34,11 +34,10 @@ export default async function BlogPostPage({ params }: Props) {
     <>
       <PageHeader eyebrow={post.category} title={post.title} description={post.description} />
 
-      <article className="pb-16">
+      <article className="pb-16 pt-10">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
-          <div className="-mt-4 mb-8 flex items-center gap-4 text-sm text-muted">
-            <Breadcrumb light items={[{ label: "Blog", href: "/blog" }, { label: post.category }]} />
-            <span>·</span>
+          <Breadcrumb items={[{ label: "Blog", href: "/blog" }, { label: post.category }]} />
+          <div className="-mt-4 mb-6 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-muted">
             <time dateTime={post.date}>
               {new Date(post.date).toLocaleDateString("en-IN", {
                 year: "numeric",
@@ -46,7 +45,7 @@ export default async function BlogPostPage({ params }: Props) {
                 day: "numeric",
               })}
             </time>
-            <span>·</span>
+            <span aria-hidden>·</span>
             <span>{post.readTime}</span>
           </div>
 

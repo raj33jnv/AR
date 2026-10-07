@@ -8,7 +8,7 @@ import { Breadcrumb } from "@/components/SectionHeading";
 import { JsonLd } from "@/components/JsonLd";
 import { getServiceSchema, getFAQSchema } from "@/lib/seo";
 import { SERVICE_DETAILS } from "@/lib/services-data";
-import { CONTACT } from "@/lib/constants";
+import { CONTACT, getEmailComposeUrl } from "@/lib/constants";
 
 type Props = {
   params: Promise<{ slug: string }>;
@@ -56,7 +56,7 @@ export default async function ServiceDetailPage({ params }: Props) {
 
       <section className="section-padding">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <Breadcrumb light items={[{ label: "Services", href: "/services" }, { label: service.title }]} />
+          <Breadcrumb items={[{ label: "Services", href: "/services" }, { label: service.title }]} />
 
           <SectionHeading
             eyebrow="Benefits"
@@ -126,7 +126,12 @@ export default async function ServiceDetailPage({ params }: Props) {
               {CONTACT.phone}
             </a>{" "}
             or email{" "}
-            <a href={CONTACT.emailHref} className="font-semibold text-accent hover:underline">
+            <a
+              href={getEmailComposeUrl(`Enquiry: ${service.title}`)}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-semibold text-accent hover:underline"
+            >
               {CONTACT.email}
             </a>
           </p>

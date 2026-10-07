@@ -8,7 +8,7 @@ import { SERVICES, CONTACT } from "@/lib/constants";
 export const metadata: Metadata = {
   title: "Our Services",
   description:
-    "Explore AR Business Solutions services: SEO, website development, social media management, Google Business profile management, ITR filing, GST registration, and business CA compliance support.",
+    "Explore AshvaGrow services: SEO, website development, social media management, Google Business profile management, ITR filing, GST registration, and business CA compliance support.",
 };
 
 export default function ServicesPage() {
@@ -16,8 +16,8 @@ export default function ServicesPage() {
     <>
       <PageHeader
         eyebrow="Services"
-        title="Our Services"
-        description="Complete business growth and compliance solutions. From digital marketing to ITR filing, GST registration, and CA support, we handle it all."
+        title="Everything Your Business Needs"
+        description="Marketing that brings you customers, and CA services that keep your business tension-free — all from one team, under one roof."
       />
 
       <section className="section-padding">
@@ -34,16 +34,18 @@ export default function ServicesPage() {
             ))}
           </div>
 
-          <div className="relative mt-14 overflow-hidden rounded-2xl bg-primary p-8 text-center sm:p-10">
-            <div className="absolute inset-0 grid-pattern opacity-20" />
-            <h2 className="relative text-xl font-bold text-white sm:text-2xl">Not sure which service you need?</h2>
+          <div className="mesh-bg relative mt-14 overflow-hidden rounded-2xl p-8 text-center sm:p-10">
+            <div className="absolute inset-0 grid-pattern" />
+            <h2 className="font-display relative text-xl font-bold text-white sm:text-2xl">
+              Not sure which service you need?
+            </h2>
             <p className="relative mt-3 text-slate-300">
               Call us at{" "}
-              <a href={CONTACT.phoneHref} className="font-semibold text-accent-light hover:underline">
+              <a href={CONTACT.phoneHref} className="font-semibold text-accent-secondary hover:underline">
                 {CONTACT.phone}
               </a>{" "}
               or{" "}
-              <Link href="/contact" className="font-semibold text-accent-light hover:underline">
+              <Link href="/contact" className="font-semibold text-accent-secondary hover:underline">
                 book a free consultation
               </Link>
               .

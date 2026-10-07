@@ -64,4 +64,4 @@ Use free tools like Instagram Insights and Facebook Analytics.
 
 ## Ready to Fix Your Social Media?
 
-AR Business Solutions manages social media for local Indian businesses — from content creation to posting and engagement. [See our social media services](/services/social-media) or [get in touch](/contact).
+AshvaGrow manages social media for local Indian businesses — from content creation to posting and engagement. [See our social media services](/services/social-media) or [get in touch](/contact).

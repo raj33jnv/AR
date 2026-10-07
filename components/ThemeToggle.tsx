@@ -2,7 +2,7 @@
 
 import { useTheme } from "@/components/ThemeProvider";
 
-export default function ThemeToggle() {
+export default function ThemeToggle({ onDark = false }: { onDark?: boolean }) {
   const { theme, toggleTheme } = useTheme();
   const isDark = theme === "dark";
 
@@ -10,8 +10,13 @@ export default function ThemeToggle() {
     <button
       type="button"
       onClick={toggleTheme}
-      aria-label={isDark ? "Switch to light mode" : "Switch to night mode"}
-      className="flex h-9 w-9 items-center justify-center rounded-lg border border-white/10 bg-white/5 text-slate-300 transition-colors hover:bg-white/10 hover:text-white"
+      aria-label={isDark ? "Switch to light mode" : "Switch to dark mode"}
+      title={isDark ? "Switch to light mode" : "Switch to dark mode"}
+      className={`flex h-9 w-9 items-center justify-center rounded-lg border transition-colors ${
+        onDark
+          ? "border-white/15 bg-white/5 text-white/80 hover:bg-white/10 hover:text-white"
+          : "border-border bg-card text-muted hover:border-accent-light/50 hover:text-accent"
+      }`}
     >
       {isDark ? <SunIcon /> : <MoonIcon />}
     </button>

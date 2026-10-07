@@ -79,4 +79,4 @@ Local SEO is the most cost-effective marketing channel for Indian small business
 
 ## Need Expert Help?
 
-Local SEO requires consistency and expertise. AR Business Solutions helps Indian businesses rank on Google with proven local SEO strategies. [Explore our SEO services](/services/seo) or [book a free consultation](/contact).
+Local SEO requires consistency and expertise. AshvaGrow helps Indian businesses rank on Google with proven local SEO strategies. [Explore our SEO services](/services/seo) or [book a free consultation](/contact).

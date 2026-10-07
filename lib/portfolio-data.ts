@@ -13,84 +13,64 @@ export type CaseStudy = {
 
 export const CASE_STUDIES: CaseStudy[] = [
   {
-    slug: "spice-garden-restaurant",
-    title: "Spice Garden Restaurant — Local SEO Success",
-    client: "Spice Garden Restaurant",
-    industry: "Restaurant & Hospitality",
-    city: "Pune",
+    slug: "dhyana-auto-service-centre",
+    title: "Dhyana Auto & Service Centre — #1 Bike Garage on Google Maps",
+    client: "Dhyana Auto & Service Centre",
+    industry: "Two-Wheeler Repair",
+    city: "Ahmedabad",
     summary:
-      "Helped a local restaurant dominate Google Maps and increase walk-in customers by 40%.",
+      "A small one-shop garage that now ranks #1 for 'garage near me for bike' — ahead of much bigger names in the same area — and gets 5–10 customers from Google every day.",
     challenge:
-      "Spice Garden had great food but zero online visibility. They weren't appearing on Google Maps or local search, losing customers to competitors with stronger digital presence.",
+      "Dhyana Auto is a small garage, and the same area has big, well-known service centres that dominated Google. Riders searching for a bike garage nearby never saw the shop — business depended entirely on people passing by.",
     solution:
-      "We optimized their Google Business Profile, implemented local SEO targeting 'best restaurant in Pune' keywords, and managed their Instagram with food photography and daily specials.",
+      "We set up and fully optimized their Google Business Profile: the right categories and service keywords, photos of the shop and the work, correct timings (open 24 hours), regular updates, and a simple system to collect genuine reviews from happy customers — with every review answered.",
     results: [
-      { metric: "Google Maps Ranking", value: "#1 in local pack" },
-      { metric: "Walk-in Increase", value: "+40% in 3 months" },
-      { metric: "Website Traffic", value: "+250%" },
-      { metric: "Instagram Followers", value: "+1,200" },
+      { metric: "Google Maps ranking", value: "#1 for 'garage near me for bike'" },
+      { metric: "Customers from Google", value: "5–10 every day" },
+      { metric: "Rating", value: "5.0★ with 18 reviews" },
+      { metric: "Competition", value: "Ranks above much bigger garages" },
     ],
-    services: ["Local SEO", "Google Business Profile", "Social Media"],
+    services: ["Google Business Profile", "Local SEO"],
   },
   {
-    slug: "sharma-dental-clinic",
-    title: "Sharma Dental Clinic — Website & Lead Generation",
-    client: "Sharma Dental Clinic",
-    industry: "Healthcare",
-    city: "Mumbai",
+    slug: "frankie-express",
+    title: "Frankie Express — Ghatlodiya's First Choice on Google",
+    client: "Frankie Express",
+    industry: "Fast Food Restaurant",
+    city: "Ghatlodiya, Ahmedabad",
     summary:
-      "Built a professional website and digital presence generating 15–20 weekly enquiries.",
+      "A fast-food outlet in Ghatlodiya that ranks first for many food searches across its area, with a 4.9★ profile that brings customers every day.",
     challenge:
-      "Dr. Sharma's clinic relied entirely on word-of-mouth. They had no website, no social media, and were missing out on patients searching online for dental services.",
+      "Frankie Express serves great food, but in a crowded food market being one more shop on the road isn't enough. Nearby customers searching for frankies and fast food on Google simply weren't finding them.",
     solution:
-      "We designed a clean, trust-building website with online appointment booking, set up local SEO for dental keywords, and created educational social media content.",
+      "Complete Google Business Profile management: mouth-watering photos, menu and price range on the profile, keywords for the dishes people actually search, regular offer posts, and steady review collection — with a reply to every customer.",
     results: [
-      { metric: "Weekly Enquiries", value: "15–20 via website" },
-      { metric: "Google Rankings", value: "Page 1 for 8 keywords" },
-      { metric: "Online Reviews", value: "45+ Google reviews" },
-      { metric: "Social Engagement", value: "+320%" },
+      { metric: "Rating", value: "4.9★ with 130+ reviews" },
+      { metric: "Area keywords", value: "#1 rank for many food searches" },
+      { metric: "Orders & walk-ins", value: "Daily customers from Google" },
+      { metric: "Profile", value: "Full menu, photos & online ordering" },
     ],
-    services: ["Website Development", "SEO", "Social Media"],
+    services: ["Google Business Profile", "Local SEO"],
   },
   {
-    slug: "kumar-electronics",
-    title: "Kumar Electronics — E-commerce Visibility",
-    client: "Kumar Electronics",
-    industry: "Retail & Electronics",
-    city: "Delhi",
+    slug: "hello-kids-toy-shop",
+    title: "Hello Kids Toys & Cycle — The Shop Parents Find First in Chandkheda",
+    client: "Hello Kids Toys & Cycle",
+    industry: "Toys & Cycles Store",
+    city: "Chandkheda, Ahmedabad",
     summary:
-      "Boosted online visibility for a retail electronics store competing with big brands.",
+      "A neighbourhood toys and kids' cycle shop in Chandkheda that parents now discover on Google — a perfect 5.0★ profile and steady walk-ins, without spending on ads.",
     challenge:
-      "Kumar Electronics was a well-established local store but losing sales to online retailers. They needed digital presence to showcase products and drive foot traffic.",
+      "Hello Kids competes with malls and online stores. Parents in Chandkheda were searching Google for toy shops and kids' cycles, but the store barely appeared and had nothing online to show its collection.",
     solution:
-      "We created a product-focused website, optimized for local electronics searches, managed Google Business with product posts, and ran targeted social campaigns for festival sales.",
+      "We built and manage their Google Business Profile: photos of the shop and collection, the right categories for both toys and cycles, correct timings and phone number one tap away, updates for new arrivals and festive seasons, and genuine customer reviews.",
     results: [
-      { metric: "Online Visibility", value: "+180%" },
-      { metric: "Store Foot Traffic", value: "+35%" },
-      { metric: "Social Media Reach", value: "50K+ monthly" },
-      { metric: "Revenue Growth", value: "+28% YoY" },
+      { metric: "Rating", value: "5.0★ — every review five stars" },
+      { metric: "Local visibility", value: "Found for toy & cycle searches in Chandkheda" },
+      { metric: "Walk-ins", value: "Parents discovering the shop daily" },
+      { metric: "Profile", value: "Complete — photos, timings & one-tap call" },
     ],
-    services: ["Website Development", "SEO", "Digital Marketing"],
-  },
-  {
-    slug: "reddy-boutique",
-    title: "Reddy Boutique — Fashion Brand on Social Media",
-    client: "Reddy Boutique",
-    industry: "Fashion & Retail",
-    city: "Hyderabad",
-    summary:
-      "Transformed a boutique's social media into a lead-generating brand with strong local SEO.",
-    challenge:
-      "Reddy Boutique had beautiful products but inconsistent social media and no Google presence. Customers couldn't find them online or see their latest collections.",
-    solution:
-      "We built a visually stunning Instagram presence, created a simple catalog website, optimized Google Business, and implemented local SEO for fashion-related searches.",
-    results: [
-      { metric: "Instagram Followers", value: "0 to 3,500 in 4 months" },
-      { metric: "Google Ranking", value: "Page 1 for 5 keywords" },
-      { metric: "Online Orders", value: "+60%" },
-      { metric: "Brand Awareness", value: "Top 3 local boutique" },
-    ],
-    services: ["Social Media", "Website Development", "SEO"],
+    services: ["Google Business Profile", "Local SEO"],
   },
 ];
 

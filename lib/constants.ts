@@ -1,36 +1,48 @@
 export const SITE = {
-  name: "AR Business Solutions",
-  tagline: "Grow Your Business Online",
+  name: "AshvaGrow",
+  tagline: "Grow Online. Stay Compliant.",
   description:
-    "AR Business Solutions helps local Indian businesses grow with SEO, website development, social media management, Google Business profiles, ITR filing, GST registration, and complete digital + CA compliance support.",
-  url: "https://arbusinessolutions.in",
+    "AshvaGrow helps Indian businesses get more customers from Google, Instagram, and WhatsApp — and takes care of ITR, GST, and CA work too. Website, SEO, Google Maps, social media, and tax filing: everything under one roof.",
+  url: "https://ashvagrow.com",
   locale: "en_IN",
 } as const;
 
 export const CONTACT = {
   phone: "+91 89051 96137",
   phoneHref: "tel:+918905196137",
-  email: "hello@arbusinessolutions.in",
-  emailHref: "mailto:hello@arbusinessolutions.in",
-  location: "Ahmedabad, India",
-  serviceArea: "Serving local businesses across India",
+  email: "ashvagrow@gmail.com",
+  emailHref: "mailto:ashvagrow@gmail.com",
+  location: "Ahmedabad, Gujarat, India",
+  serviceArea: "Clients across India",
   hours: "Mon – Sat: 9:00 AM – 7:00 PM IST",
   whatsapp: "918905196137",
   whatsappHref: "https://wa.me/918905196137",
 } as const;
 
+/**
+ * Gmail compose link (opens in a new tab). More reliable than `mailto:` —
+ * mailto silently does nothing for visitors without a desktop mail app,
+ * while most of our visitors are logged into Gmail in the browser.
+ */
+export function getEmailComposeUrl(subject = "", body = "") {
+  const params = new URLSearchParams({ view: "cm", fs: "1", to: CONTACT.email });
+  if (subject) params.set("su", subject);
+  if (body) params.set("body", body);
+  return `https://mail.google.com/mail/?${params.toString()}`;
+}
+
 export const MARQUEE_ITEMS = [
-  "SEO Optimization",
+  "Google Ranking (SEO)",
   "Website Development",
-  "Google Business",
-  "Social Media",
+  "Google Maps Listing",
+  "Instagram & Facebook",
   "ITR Filing",
   "GST Registration",
-  "CA Compliance",
-  "Local SEO",
-  "Digital Marketing",
-  "Content Strategy",
-  "Brand Growth",
+  "GST Returns",
+  "CA Services",
+  "Online Ads",
+  "Business Branding",
+  "WhatsApp Marketing",
 ] as const;
 
 export const NAV_LINKS = [
@@ -48,7 +60,7 @@ export const SERVICES = [
     slug: "seo",
     title: "SEO Services",
     shortDescription:
-      "Rank higher on Google with proven local and organic SEO strategies tailored for Indian businesses.",
+      "When customers search on Google for what you sell, your business should come up first. We make that happen.",
     icon: "search",
     href: "/services/seo",
   },
@@ -56,7 +68,7 @@ export const SERVICES = [
     slug: "website-development",
     title: "Website Development",
     shortDescription:
-      "Professional, mobile-friendly websites designed to convert visitors into customers.",
+      "A clean, fast website that opens perfectly on every phone — and brings you enquiries, not just visits.",
     icon: "globe",
     href: "/services/website-development",
   },
@@ -64,7 +76,7 @@ export const SERVICES = [
     slug: "social-media",
     title: "Social Media Management",
     shortDescription:
-      "Build your brand presence on Instagram, Facebook, and LinkedIn with engaging content.",
+      "We post for you on Instagram and Facebook — regular, good-looking posts that keep your brand active and known.",
     icon: "share",
     href: "/services/social-media",
   },
@@ -72,15 +84,15 @@ export const SERVICES = [
     slug: "google-business",
     title: "Google Business Profile",
     shortDescription:
-      "Get found on Google Maps and local search with optimized business profiles and reviews.",
+      "Show up on Google Maps with photos, timings, and reviews — so nearby customers find you and call you.",
     icon: "map",
     href: "/services/google-business",
   },
   {
     slug: "digital-marketing",
-    title: "Digital Marketing Suite",
+    title: "Complete Digital Marketing",
     shortDescription:
-      "End-to-end digital solutions — from strategy to execution — for complete online growth.",
+      "SEO, website, social media, and ads — everything together, handled by one team under one monthly plan.",
     icon: "chart",
     href: "/services/digital-marketing",
   },
@@ -88,7 +100,7 @@ export const SERVICES = [
     slug: "itr-filing",
     title: "ITR Filing Services",
     shortDescription:
-      "Accurate and timely income tax return filing for salaried professionals, freelancers, and business owners.",
+      "We file your income tax return correctly and on time — for salaried people, freelancers, and business owners.",
     icon: "file-text",
     href: "/services/itr-filing",
   },
@@ -96,15 +108,15 @@ export const SERVICES = [
     slug: "gst-registration",
     title: "GST Registration & Filing",
     shortDescription:
-      "Hassle-free GST registration, return filing, and compliance support for new and growing businesses.",
+      "New GST number, monthly returns, and due-date reminders — no late fees, no tension.",
     icon: "receipt",
     href: "/services/gst-registration",
   },
   {
     slug: "ca-compliance",
-    title: "Business CA Compliance",
+    title: "Business CA Services",
     shortDescription:
-      "End-to-end CA support for business registrations, ROC filings, bookkeeping, and statutory compliance.",
+      "Company registration, bookkeeping, TDS, and yearly filings — a CA team that explains everything in simple words.",
     icon: "briefcase",
     href: "/services/ca-compliance",
   },
@@ -112,175 +124,187 @@ export const SERVICES = [
 
 export const STATS = [
   { value: "50+", label: "Businesses Served" },
-  { value: "3x", label: "Avg. Traffic Growth" },
-  { value: "95%", label: "Client Satisfaction" },
-  { value: "24/7", label: "Support Available" },
+  { value: "3x", label: "Growth in Enquiries" },
+  { value: "95%", label: "Clients Stay With Us" },
+  { value: "8+", label: "Services Under One Roof" },
 ] as const;
 
 export const DIFFERENTIATORS = [
   {
-    title: "Local Focus",
+    icon: "target",
+    title: "We Know Local Business",
     description:
-      "We understand the Indian market and help local businesses compete effectively online.",
+      "We understand how Indian customers search and buy — whether you run a shop, clinic, restaurant, or startup.",
   },
   {
-    title: "End-to-End Digital",
+    icon: "layers",
+    title: "Marketing + CA Work, One Team",
     description:
-      "From SEO to social media to websites — one partner for all your digital needs.",
+      "Website, Google, social media, GST, ITR — stop running to five different people. One call does it all.",
   },
   {
-    title: "Measurable Results",
+    icon: "trending",
+    title: "Results You Can See",
     description:
-      "Track rankings, traffic, and leads with transparent monthly reports.",
+      "A simple report every month: your Google ranking, calls, and enquiries. No confusing charts.",
   },
   {
-    title: "Affordable Packages",
+    icon: "wallet",
+    title: "Honest, Budget-Friendly Pricing",
     description:
-      "Flexible pricing designed for small and growing businesses across India.",
+      "Packages made for small business budgets. Clear prices, proper bills, no hidden charges — ever.",
   },
 ] as const;
 
 export const PROCESS_STEPS = [
   {
     step: 1,
-    title: "Discover",
-    description: "We learn about your business, goals, and target audience.",
+    title: "Talk to Us",
+    description: "A free call or WhatsApp chat — we understand your business and what you want.",
   },
   {
     step: 2,
-    title: "Strategy",
-    description: "We create a tailored digital plan with clear milestones.",
+    title: "Get a Plan",
+    description: "We give you a simple plan: what we'll do, by when, and at what price.",
   },
   {
     step: 3,
-    title: "Execute",
-    description: "Our team implements SEO, content, and campaigns.",
+    title: "We Do the Work",
+    description: "Website, Google, social media, filings — our team handles everything.",
   },
   {
     step: 4,
-    title: "Grow",
-    description: "We optimize continuously and scale what works.",
+    title: "You Grow",
+    description: "You see progress every month, and we keep improving what works.",
   },
 ] as const;
 
 export const TESTIMONIALS = [
   {
     quote:
-      "AR Business Solutions helped our restaurant rank #1 on Google Maps in Pune. Our walk-in customers increased by 40% in just 3 months.",
-    name: "Rajesh Patel",
-    business: "Spice Garden Restaurant",
-    city: "Pune",
+      "I run a small garage, and there are much bigger names in my area. Still, AshvaGrow made my shop #1 on Google Maps for 'garage near me for bike' — I get 5 to 10 customers from Google every single day.",
+    name: "Dhyana Auto & Service Centre",
+    business: "Two-Wheeler Garage",
+    city: "Ahmedabad",
   },
   {
     quote:
-      "They built our website and manage our social media. We now get 15–20 enquiries every week through our online presence.",
-    name: "Priya Sharma",
-    business: "Sharma Dental Clinic",
-    city: "Mumbai",
+      "Our outlet now ranks first for so many food searches in our area. With a 4.9★ profile and 130+ reviews, a big part of our daily orders comes straight from Google.",
+    name: "Frankie Express",
+    business: "Fast Food Restaurant",
+    city: "Ahmedabad",
   },
   {
     quote:
-      "Professional, affordable, and results-driven. Our retail store's online visibility improved dramatically after working with AR.",
-    name: "Amit Kumar",
-    business: "Kumar Electronics",
-    city: "Delhi",
-  },
-  {
-    quote:
-      "The team set up our Google Business profile and handled our SEO. We went from page 3 to page 1 for our main keywords.",
-    name: "Sneha Reddy",
-    business: "Reddy Boutique",
-    city: "Hyderabad",
+      "Parents search on Google for toys and kids' cycles and reach our shop directly. AshvaGrow handles our page completely — photos, updates, reviews — we have a 5.0★ rating and the walk-ins keep coming.",
+    name: "Hello Kids Toys & Cycle",
+    business: "Toys & Cycles Shop",
+    city: "Chandkheda, Ahmedabad",
   },
 ] as const;
 
-export const PRICING_TIERS = [
+export type PricingTier = {
+  name: string;
+  price: string;
+  period: string;
+  originalPrice?: string;
+  discount?: string;
+  description: string;
+  features: readonly string[];
+  highlighted: boolean;
+  /** Custom-quote plan: shows WhatsApp & email buttons instead of a fixed price. */
+  custom?: boolean;
+  cta: string;
+};
+
+export const PRICING_TIERS: readonly PricingTier[] = [
   {
     name: "Starter",
-    originalPrice: "₹12,999",
-    price: "₹9,999",
+    originalPrice: "₹14,999",
+    price: "₹11,999",
     period: "/year",
-    discount: "23% OFF",
-    description: "Perfect for small local businesses getting started online.",
+    discount: "20% OFF",
+    description: "For small shops and new businesses taking their first step online.",
     features: [
-      "Google Business Profile setup & optimization",
-      "Basic local SEO (5 keywords)",
-      "1 social media platform management",
-      "Quarterly performance reports",
-      "Email support",
+      "Google Maps listing setup & optimization",
+      "Google Business page managed for you",
+      "Basic Google ranking work (5 keywords)",
+      "Progress report every 3 months",
+      "Email & WhatsApp support",
     ],
     highlighted: false,
     cta: "Get Started",
   },
   {
     name: "Growth",
-    originalPrice: "₹26,999",
-    price: "₹19,999",
+    originalPrice: "₹29,999",
+    price: "₹24,999",
     period: "/year",
-    discount: "26% OFF",
-    description: "For growing businesses ready to scale their digital presence.",
+    discount: "17% OFF",
+    description: "For businesses that want more enquiries and a stronger online name.",
     features: [
       "Professional website (up to 5 pages)",
-      "Advanced SEO (15 keywords)",
-      "2 social media platforms",
-      "Google Business Profile management",
-      "Bi-weekly content creation",
+      "Advanced Google ranking work (15 keywords)",
+      "Google Business page managed for you",
+      "360° view of your business location on Google",
+      "2 social media pages managed",
+      "New posts & content every 2 weeks",
       "Priority support",
     ],
     highlighted: true,
-    cta: "Most Popular",
+    cta: "Choose Growth",
   },
   {
-    name: "Premium",
-    originalPrice: "₹39,999",
-    price: "₹29,999",
-    period: "/year",
-    discount: "25% OFF",
-    description: "Complete digital presence with full-service marketing.",
+    name: "Custom Plan",
+    price: "Custom",
+    period: "",
+    description: "Have your own requirement? Tell us what you need — we'll build a plan around it.",
     features: [
-      "Custom website with CMS",
-      "Full SEO suite (30+ keywords)",
-      "All social media platforms",
-      "Google Ads support",
-      "Weekly content & campaigns",
-      "Dedicated account manager",
-      "Quarterly strategy calls",
+      "Pick any services — marketing, website, CA work",
+      "Plan and price based on your exact requirement",
+      "Full option: SEO, ads, social media & filings together",
+      "A dedicated manager for your account",
+      "Quotation within 24 hours — no obligation",
     ],
     highlighted: false,
-    cta: "Contact Us",
+    custom: true,
+    cta: "Get a Quote",
   },
 ] as const;
 
 export const TEAM = [
   {
     name: "Founder & CEO",
-    role: "Digital Strategy Lead",
-    bio: "Passionate about helping local Indian businesses thrive in the digital age with practical, results-focused solutions.",
+    role: "Digital Growth Lead",
+    bio: "Helps Indian businesses get more customers online with simple, practical marketing — no jargon, just results.",
   },
   {
-    name: "Digital Strategist",
-    role: "SEO & Marketing Expert",
-    bio: "Specializes in local SEO, Google Business optimization, and data-driven marketing campaigns for SMBs.",
+    name: "Compliance Lead",
+    role: "Tax & CA Services Expert",
+    bio: "Takes care of GST, ITR, and company filings so our clients never miss a due date or pay a late fee.",
   },
 ] as const;
 
 export const VALUES = [
   {
-    title: "Results-Driven",
-    description: "Every strategy is built around measurable outcomes — rankings, traffic, and leads.",
+    icon: "trending",
+    title: "Results First",
+    description: "We measure success in customers, calls, and enquiries — not just likes and followers.",
   },
   {
-    title: "Transparent",
-    description: "Clear reporting, honest communication, and no hidden fees.",
+    icon: "shield",
+    title: "Honest & Transparent",
+    description: "Clear prices, proper bills, simple reports, and straight advice. No hidden charges.",
   },
   {
-    title: "Local Partnership",
-    description: "We treat your business like our own and grow alongside you.",
+    icon: "handshake",
+    title: "Long-Term Partnership",
+    description: "Most of our clients stay with us year after year — we grow when you grow.",
   },
 ] as const;
 
 export const SOCIAL_LINKS = [
-  { platform: "Instagram", href: "#", label: "Instagram" },
-  { platform: "Facebook", href: "#", label: "Facebook" },
-  { platform: "LinkedIn", href: "#", label: "LinkedIn" },
+  { platform: "Instagram", href: "#", label: "Follow AshvaGrow on Instagram" },
+  { platform: "Facebook", href: "#", label: "Follow AshvaGrow on Facebook" },
+  { platform: "LinkedIn", href: "#", label: "Connect with AshvaGrow on LinkedIn" },
 ] as const;

@@ -13,452 +13,489 @@ export const SERVICE_DETAILS: Record<string, ServiceDetail> = {
   seo: {
     slug: "seo",
     title: "SEO Services",
-    headline: "Rank Higher on Google & Drive Organic Traffic",
+    headline: "Come Up First When Customers Search on Google",
     description:
-      "Our SEO services help local Indian businesses appear at the top of Google search results. From keyword research to on-page optimization and link building, we deliver sustainable organic growth.",
+      "When someone types 'best salon near me' or 'wholesale cloth market in Ahmedabad', the businesses on top get the calls. SEO is the work that puts your business there — without paying for every click. We do it step by step and show you the progress every month.",
     benefits: [
       {
-        title: "Local SEO Expertise",
+        title: "Be Visible in Your City",
         description:
-          "Dominate local search results and Google Maps for your city and neighborhood.",
+          "Come up on top in Google and Google Maps when people in your area search for what you sell.",
       },
       {
-        title: "Keyword Rankings",
+        title: "The Right Keywords",
         description:
-          "Target high-intent keywords your customers are searching for right now.",
+          "We find the exact words your customers type — and make your business show up for them.",
       },
       {
-        title: "Technical SEO",
+        title: "A Faster, Better Website",
         description:
-          "Fix site speed, mobile usability, and crawl issues that hurt rankings.",
+          "We fix slow loading, mobile problems, and technical issues that push your site down on Google.",
       },
       {
-        title: "Content Strategy",
+        title: "Free, Ongoing Customers",
         description:
-          "SEO-optimized blog posts and landing pages that attract and convert.",
+          "Unlike ads, SEO keeps working — customers keep finding you without paying for every click.",
       },
     ],
     includes: [
-      "Comprehensive SEO audit",
-      "Keyword research & mapping",
-      "On-page optimization",
-      "Local SEO & Google Maps optimization",
-      "Monthly ranking & traffic reports",
-      "Competitor analysis",
-      "Content recommendations",
+      "Full check-up of your current Google presence",
+      "Keyword research for your business & city",
+      "Website page improvements (titles, content, speed)",
+      "Google Maps & local search optimization",
+      "Simple monthly report — rankings, visits, calls",
+      "A look at what your competitors are doing",
+      "Content ideas that bring customers",
     ],
     process: [
-      { step: 1, title: "Audit", description: "Analyze your current SEO performance and competitors." },
-      { step: 2, title: "Strategy", description: "Build a keyword and content plan for your market." },
-      { step: 3, title: "Optimize", description: "Implement on-page, technical, and local SEO fixes." },
-      { step: 4, title: "Monitor", description: "Track rankings and refine strategy monthly." },
+      { step: 1, title: "Check", description: "We see where your business stands on Google today." },
+      { step: 2, title: "Plan", description: "We pick the keywords and pages that will bring customers." },
+      { step: 3, title: "Improve", description: "We fix and improve your website and Google listing." },
+      { step: 4, title: "Report", description: "Every month you see what improved, in simple language." },
     ],
     faqs: [
       {
-        question: "How long until I see SEO results?",
+        question: "How long before I see results?",
         answer:
-          "Most clients see noticeable improvements in 2–3 months. Competitive keywords may take 4–6 months for top rankings.",
+          "Most businesses see clear improvement in 2–3 months. Very competitive keywords can take 4–6 months to reach the top. SEO is slow to start but keeps giving results for years.",
       },
       {
-        question: "Do you guarantee #1 rankings?",
+        question: "Do you guarantee the #1 position?",
         answer:
-          "No ethical SEO agency guarantees #1 rankings. We focus on sustainable growth and transparent reporting.",
+          "No honest agency can guarantee #1 on Google — Google decides that. What we guarantee is proper work, steady improvement, and a clear report every month.",
       },
       {
-        question: "Is SEO suitable for small local businesses?",
+        question: "My business is small. Is SEO worth it for me?",
         answer:
-          "Absolutely. Local SEO is one of the most cost-effective ways for small businesses to get found online.",
+          "Yes — especially for small businesses. Ranking for searches in your own area is one of the cheapest ways to get regular customers without spending on ads daily.",
       },
     ],
   },
   "website-development": {
     slug: "website-development",
     title: "Website Development",
-    headline: "Professional Websites That Convert Visitors into Customers",
+    headline: "A Website That Brings You Customers, Not Just Compliments",
     description:
-      "We design and build fast, mobile-friendly websites tailored for Indian businesses. From simple landing pages to full business sites with CMS — we handle design, development, and maintenance.",
+      "Today, customers check your website before they call you. We build clean, fast websites that open perfectly on every mobile phone, show what you offer clearly, and make it easy for customers to call or WhatsApp you. Design, development, and maintenance — all handled by us.",
     benefits: [
       {
-        title: "Mobile-First Design",
-        description: "Over 80% of Indian users browse on mobile — your site will look perfect on every device.",
+        title: "Perfect on Mobile",
+        description:
+          "Most of your customers will open your site on a phone. It will look and work perfectly there.",
       },
       {
-        title: "Fast & SEO-Ready",
-        description: "Built with performance and search engine visibility in mind from day one.",
+        title: "Fast & Google-Ready",
+        description:
+          "Quick loading and built the way Google likes — so your site can rank well from day one.",
       },
       {
-        title: "Easy to Update",
-        description: "Manage your content without technical knowledge using intuitive CMS options.",
+        title: "Easy for You to Update",
+        description:
+          "Change prices, photos, or offers yourself — no technical knowledge needed. We teach you how.",
       },
       {
-        title: "Ongoing Support",
-        description: "We handle updates, backups, and security so you can focus on your business.",
+        title: "We Maintain It",
+        description:
+          "Updates, backups, and security are on us. You focus on your business, not on the website.",
       },
     ],
     includes: [
-      "Custom responsive design",
+      "Design made for your business (not a copy-paste template)",
       "Up to 10 pages",
-      "Contact forms & lead capture",
-      "Google Analytics setup",
-      "SSL certificate & hosting guidance",
-      "Basic SEO setup",
-      "30-day post-launch support",
+      "Call, WhatsApp & enquiry form buttons",
+      "Google Analytics — see how many people visit",
+      "SSL (the secure lock sign) & hosting setup",
+      "Basic SEO setup included",
+      "30 days of free support after launch",
     ],
     process: [
-      { step: 1, title: "Discovery", description: "Understand your brand, goals, and target audience." },
-      { step: 2, title: "Design", description: "Create wireframes and visual mockups for approval." },
-      { step: 3, title: "Develop", description: "Build, test, and optimize your website." },
-      { step: 4, title: "Launch", description: "Go live with training and ongoing support." },
+      { step: 1, title: "Understand", description: "We learn about your business, customers, and what you want." },
+      { step: 2, title: "Design", description: "You see the design first and approve it before we build." },
+      { step: 3, title: "Build", description: "We develop the site and test it on all phones and browsers." },
+      { step: 4, title: "Launch", description: "Your site goes live. We train you and stay available for help." },
     ],
     faqs: [
       {
-        question: "How long does it take to build a website?",
-        answer: "A standard business website takes 2–4 weeks. Complex projects may take 6–8 weeks.",
+        question: "How many days does a website take?",
+        answer:
+          "A standard business website takes 2–4 weeks. Bigger projects with special features can take 6–8 weeks. We give you a clear timeline before starting.",
       },
       {
         question: "Can I update the website myself?",
-        answer: "Yes. We provide CMS access and a quick training session so you can update content easily.",
+        answer:
+          "Yes. We set it up so you can change text, photos, and prices easily — and we give you a short training session on WhatsApp or a call.",
       },
       {
-        question: "Do you provide hosting?",
-        answer: "We guide you to reliable, affordable hosting options and handle the setup for you.",
+        question: "What about domain and hosting?",
+        answer:
+          "We help you buy your domain (like yourshop.com) and set up good, affordable hosting in your own name — so everything always belongs to you.",
       },
     ],
   },
   "social-media": {
     slug: "social-media",
     title: "Social Media Management",
-    headline: "Build Your Brand & Engage Customers on Social Media",
+    headline: "Stay Active on Instagram & Facebook — Without Lifting a Finger",
     description:
-      "We manage your social media presence on Instagram, Facebook, and LinkedIn — creating content, posting consistently, and engaging with your audience to build brand loyalty and drive leads.",
+      "Customers trust a business whose Instagram and Facebook look fresh and active. But posting regularly is hard when you're busy running the business. We design the posts, write the captions, post them on time, and reply to comments — you just approve on WhatsApp.",
     benefits: [
       {
-        title: "Consistent Posting",
-        description: "Regular, on-brand content that keeps your audience engaged and informed.",
+        title: "Regular Posting",
+        description:
+          "Festivals, offers, new stock, behind-the-scenes — your pages stay active every week.",
       },
       {
-        title: "Brand Building",
-        description: "Develop a cohesive visual identity and voice across all platforms.",
+        title: "A Brand People Remember",
+        description:
+          "Same colours, same style, professional look — your business starts looking like a brand.",
       },
       {
-        title: "Audience Growth",
-        description: "Strategies to grow followers and reach more potential customers.",
+        title: "More Followers, Real Ones",
+        description:
+          "We grow your reach with content people in your area actually want to see and share.",
       },
       {
-        title: "Lead Generation",
-        description: "Social content designed to drive enquiries and website visits.",
+        title: "Enquiries, Not Just Likes",
+        description:
+          "Every post has a purpose — making people visit, call, or message your business.",
       },
     ],
     includes: [
-      "Platform setup & optimization",
-      "Content calendar (monthly)",
-      "12–20 posts per month",
-      "Graphic design for posts",
-      "Community engagement",
-      "Hashtag & trend research",
-      "Monthly analytics report",
+      "Page setup & professional profile makeover",
+      "Monthly content plan (you approve it first)",
+      "12–20 designed posts every month",
+      "Festival & offer creatives",
+      "Replying to comments & messages",
+      "Hashtags & trends that fit your business",
+      "Simple monthly report — reach, followers, enquiries",
     ],
     process: [
-      { step: 1, title: "Brand Audit", description: "Review your current social presence and competitors." },
-      { step: 2, title: "Strategy", description: "Define content pillars, posting schedule, and goals." },
-      { step: 3, title: "Create", description: "Design and write engaging posts and stories." },
-      { step: 4, title: "Engage", description: "Monitor, respond, and optimize based on performance." },
+      { step: 1, title: "Review", description: "We study your current pages and your competitors' pages." },
+      { step: 2, title: "Plan", description: "We make a monthly content plan and share it for approval." },
+      { step: 3, title: "Post", description: "We design, write, and post — consistently, on schedule." },
+      { step: 4, title: "Improve", description: "We see what people liked and do more of what works." },
     ],
     faqs: [
       {
-        question: "Which platforms do you manage?",
-        answer: "Instagram, Facebook, and LinkedIn. We recommend platforms based on your target audience.",
+        question: "Which platforms do you handle?",
+        answer:
+          "Instagram, Facebook, and LinkedIn. We'll suggest which ones matter for YOUR business — a boutique needs Instagram, a B2B supplier may need LinkedIn.",
       },
       {
-        question: "Do you create the content?",
-        answer: "Yes. We handle copywriting, graphic design, and scheduling. You approve before posting.",
+        question: "Who makes the posts and photos?",
+        answer:
+          "Our team designs every post and writes the captions. You can send us photos from your shop on WhatsApp, and we turn them into professional posts. You approve everything before it goes live.",
       },
       {
-        question: "Can you run paid social ads?",
-        answer: "Yes, paid social is available in our Premium package or as an add-on service.",
+        question: "Can you also run paid ads?",
+        answer:
+          "Yes. Instagram and Facebook ads are available as an add-on or as part of a custom plan — useful for offers, festival sales, and new launches.",
       },
     ],
   },
   "google-business": {
     slug: "google-business",
     title: "Google Business Profile",
-    headline: "Get Found on Google Maps & Local Search",
+    headline: "Be on Google Maps — Where Nearby Customers Are Searching",
     description:
-      "We set up, optimize, and manage your Google Business Profile so local customers find you when searching on Google Maps and local search results.",
+      "When someone searches 'medical store near me' or 'CA in Ahmedabad', Google shows a map with 3 businesses on top. Those 3 get the calls. We set up and manage your Google Business Profile — photos, timings, reviews, offers — so your business earns that spot.",
     benefits: [
       {
-        title: "Local Visibility",
-        description: "Appear in the local pack when customers search for your services nearby.",
+        title: "Found by Nearby Customers",
+        description:
+          "Show up in the top map results when people around you search for what you offer.",
       },
       {
-        title: "Review Management",
-        description: "Strategies to earn more positive reviews and respond professionally.",
+        title: "More & Better Reviews",
+        description:
+          "We help you get genuine 5-star reviews from happy customers and reply to every review properly.",
       },
       {
-        title: "Accurate Information",
-        description: "Ensure your hours, location, and contact details are always up to date.",
+        title: "Always Correct Details",
+        description:
+          "Timings, phone number, address, photos — always updated, so customers never get wrong info.",
       },
       {
-        title: "Posts & Updates",
-        description: "Regular Google posts to promote offers, events, and news.",
+        title: "Offers & Updates on Google",
+        description:
+          "We post your offers and news directly on Google — visible to everyone who finds you.",
       },
     ],
     includes: [
-      "Profile creation or claim",
-      "Complete profile optimization",
-      "Category & keyword optimization",
-      "Photo & video uploads",
-      "Review response templates",
-      "Google Posts (4/month)",
-      "Monthly insights report",
+      "New profile creation (or claiming your existing one)",
+      "Complete profile setup — every section filled properly",
+      "Right business categories & keywords",
+      "Professional photo & video uploads",
+      "Ready-made replies for customer reviews",
+      "4 Google posts every month",
+      "Monthly report — searches, calls, direction requests",
     ],
     process: [
-      { step: 1, title: "Setup", description: "Create or claim your Google Business Profile." },
-      { step: 2, title: "Optimize", description: "Fill every field, add photos, and set categories." },
-      { step: 3, title: "Promote", description: "Post updates and encourage customer reviews." },
-      { step: 4, title: "Maintain", description: "Keep information current and monitor performance." },
+      { step: 1, title: "Setup", description: "We create or claim your profile and get it verified." },
+      { step: 2, title: "Complete", description: "Every detail, photo, and category filled the right way." },
+      { step: 3, title: "Promote", description: "Regular posts and a simple system to collect reviews." },
+      { step: 4, title: "Maintain", description: "We keep it updated and show you the results monthly." },
     ],
     faqs: [
       {
-        question: "Why is Google Business Profile important?",
+        question: "Why does Google Business Profile matter so much?",
         answer:
-          "46% of all Google searches have local intent. A optimized profile puts you in front of nearby customers.",
+          "Nearly half of all Google searches are people looking for something nearby. A complete, active profile means your business shows up — with your phone number one tap away. And it's free marketing.",
       },
       {
         question: "Can you remove bad reviews?",
         answer:
-          "We cannot remove legitimate reviews, but we help you earn more positive ones and respond professionally.",
+          "Genuine reviews can't be removed — by anyone who says otherwise, be careful. What we do: help you earn many more positive reviews and reply to negative ones professionally, which customers notice and respect.",
       },
       {
-        question: "How quickly will I appear on Maps?",
-        answer: "Once verified, your profile can appear within days. Rankings improve with optimization over time.",
+        question: "How soon will my business show on Maps?",
+        answer:
+          "Once verified, your profile appears within days. Reaching the top 3 map results takes consistent work over a few weeks to months, depending on competition in your area.",
       },
     ],
   },
   "digital-marketing": {
     slug: "digital-marketing",
-    title: "Digital Marketing Suite",
-    headline: "Complete Digital Solutions for Business Growth",
+    title: "Complete Digital Marketing",
+    headline: "Everything Online, Handled by One Team",
     description:
-      "Our full digital marketing suite combines SEO, website development, social media, Google Business, and paid advertising into one cohesive strategy — solving all your online business challenges.",
+      "Website from one person, posts from another, ads from a third — and nobody talks to each other? We solve that. Our complete plan covers your website, Google ranking, Google Maps, social media, and ads — one team, one plan, one monthly report, one phone number to call.",
     benefits: [
       {
-        title: "One Partner",
-        description: "No need to juggle multiple agencies — we handle everything digital.",
+        title: "One Team for Everything",
+        description:
+          "No more coordinating between a website person, a designer, and an ads agency. We handle it all.",
       },
       {
-        title: "Integrated Strategy",
-        description: "All channels work together for maximum impact and ROI.",
+        title: "Everything Works Together",
+        description:
+          "Your website, Google listing, and social pages support each other — so every rupee works harder.",
       },
       {
-        title: "Scalable Plans",
-        description: "Start small and scale up as your business grows.",
+        title: "Start Small, Grow Big",
+        description:
+          "Begin with what your budget allows and add more as results come in.",
       },
       {
-        title: "Dedicated Support",
-        description: "A single point of contact who knows your business inside out.",
+        title: "One Person Who Knows You",
+        description:
+          "A dedicated manager who understands your business and is one call away.",
       },
     ],
     includes: [
-      "Full SEO & local search optimization",
+      "Google ranking (SEO) & local search work",
       "Website design & maintenance",
-      "Social media management (all platforms)",
-      "Google Business Profile management",
-      "Google Ads campaign setup",
-      "Email marketing setup",
-      "Monthly strategy & review calls",
-      "Comprehensive analytics dashboard",
+      "Instagram, Facebook & LinkedIn management",
+      "Google Maps profile management",
+      "Google Ads setup & management",
+      "Email/WhatsApp marketing setup",
+      "Monthly plan & review call",
+      "One simple report for everything",
     ],
     process: [
-      { step: 1, title: "Assessment", description: "Full digital audit of your current online presence." },
-      { step: 2, title: "Roadmap", description: "12-month digital growth plan with priorities." },
-      { step: 3, title: "Execute", description: "Launch all channels with coordinated campaigns." },
-      { step: 4, title: "Scale", description: "Double down on what works and expand reach." },
+      { step: 1, title: "Check-Up", description: "We review your entire online presence — the good and the gaps." },
+      { step: 2, title: "Roadmap", description: "A 12-month growth plan, in simple words, with priorities." },
+      { step: 3, title: "Launch", description: "We get everything running — website, Google, social, ads." },
+      { step: 4, title: "Scale", description: "We put more effort into whatever brings you the most customers." },
     ],
     faqs: [
       {
-        question: "Is this suitable for new businesses?",
+        question: "Is this right for a new business?",
         answer:
-          "Yes. We tailor the suite to your stage — whether you're launching or scaling an established business.",
+          "Yes. For new businesses we set up the basics first — website, Google Maps, social pages — and then grow step by step. You don't need to start with everything at once.",
       },
       {
-        question: "What's the minimum commitment?",
-        answer: "We recommend a 3-month minimum to see meaningful results across channels.",
+        question: "How many months should I commit?",
+        answer:
+          "We suggest at least 3 months. Online growth is like a new shop — footfall builds week by week, not overnight. Most clients see clear results within the first 2–3 months.",
       },
       {
-        question: "Can I pick individual services instead?",
-        answer: "Absolutely. Each service is available standalone. The suite is for businesses wanting everything.",
+        question: "Can I take just one or two services instead?",
+        answer:
+          "Of course. Every service is available separately. The complete plan is simply cheaper and easier than buying services one by one.",
       },
     ],
   },
   "itr-filing": {
     slug: "itr-filing",
     title: "ITR Filing Services",
-    headline: "Stress-Free Income Tax Return Filing with Expert Guidance",
+    headline: "ITR Filed Correctly, On Time — Without the Headache",
     description:
-      "We help salaried professionals, freelancers, and business owners file accurate ITR on time. From document review to deduction checks and final filing, our team ensures smooth, compliant submissions.",
+      "Salary, freelancing, shop income, rent, shares — whatever you earn, we file your Income Tax Return properly and on time. We check every deduction you can legally claim, so you don't pay even one rupee extra tax. Just share your documents on WhatsApp; we handle the rest.",
     benefits: [
       {
-        title: "Accurate Filing",
-        description: "Minimize errors and notices with expert review before submission.",
+        title: "No Mistakes, No Notices",
+        description:
+          "An expert checks everything before filing — so you avoid errors that bring income tax notices.",
       },
       {
-        title: "Maximum Eligible Deductions",
-        description: "Claim deductions and exemptions you are legally entitled to.",
+        title: "Save Every Rupee You Can",
+        description:
+          "80C, HRA, home loan, insurance — we make sure you claim every deduction you're allowed.",
       },
       {
-        title: "On-Time Compliance",
-        description: "Never miss deadlines with timely reminders and filing support.",
+        title: "Never Miss the Deadline",
+        description:
+          "We remind you, collect documents early, and file before the due date — no late fees.",
       },
       {
-        title: "Post-Filing Assistance",
-        description: "Support for verification, intimation checks, and basic notice handling.",
+        title: "Help Even After Filing",
+        description:
+          "E-verification, refund tracking, and help understanding any letter from the tax department.",
       },
     ],
     includes: [
-      "ITR type selection (ITR-1/2/3/4 guidance)",
-      "Income and deduction review",
-      "Tax computation and optimization",
-      "Return preparation and filing",
-      "E-verification assistance",
-      "Advance tax/self-assessment tax guidance",
-      "Basic notice response support",
+      "Choosing the right ITR form for you (ITR-1/2/3/4)",
+      "Checking all income & deductions",
+      "Calculating tax the most beneficial way",
+      "Preparing & filing your return",
+      "E-verification help",
+      "Advance tax guidance (if needed)",
+      "Help with basic tax department notices",
     ],
     process: [
-      { step: 1, title: "Collect", description: "Gather PAN, AIS, Form 16/26AS, and income records." },
-      { step: 2, title: "Review", description: "Verify income heads, deductions, and tax liability." },
-      { step: 3, title: "File", description: "Prepare and submit your ITR accurately before deadline." },
-      { step: 4, title: "Confirm", description: "Complete e-verification and share filing acknowledgment." },
+      { step: 1, title: "Share", description: "Send PAN, Form 16, and income details — WhatsApp works." },
+      { step: 2, title: "Check", description: "We verify everything and find every saving you can claim." },
+      { step: 3, title: "File", description: "We file your return correctly, well before the deadline." },
+      { step: 4, title: "Done", description: "E-verify, get your acknowledgment, and track your refund." },
     ],
     faqs: [
       {
-        question: "Who should file an ITR?",
+        question: "Who needs to file an ITR?",
         answer:
-          "Salaried individuals, freelancers, business owners, and anyone with taxable income or specific compliance requirements should file ITR.",
+          "If your yearly income is above the basic limit, you should file. Even below it, filing helps — for loans, visas, credit cards, and claiming TDS refunds. Salaried, freelancers, shop owners, landlords — we file for all.",
       },
       {
-        question: "Can you help if I missed last year's filing?",
+        question: "I missed filing last year. Can you help?",
         answer:
-          "Yes, we assist with belated or updated returns based on the latest applicable income tax rules.",
+          "Yes. In many cases a belated or updated return can still be filed. Share your details and we'll tell you exactly what's possible and what it will cost.",
       },
       {
-        question: "Do you support freelancers and consultants?",
+        question: "What documents do I need to give?",
         answer:
-          "Absolutely. We handle ITR filing for freelancers, consultants, and professionals with business or professional income.",
+          "Usually just PAN, Aadhaar, Form 16 (if salaried), bank details, and proof of investments or expenses you want to claim. We send you a simple checklist — most clients finish everything on WhatsApp.",
       },
     ],
   },
   "gst-registration": {
     slug: "gst-registration",
     title: "GST Registration & Filing",
-    headline: "Complete GST Setup and Return Filing for Your Business",
+    headline: "GST Number, Monthly Returns, Zero Late Fees",
     description:
-      "From new GST registration to monthly or quarterly return filing, we handle the full compliance workflow so you can run your business confidently without tax-related confusion.",
+      "Need a GST number for your new business? Or tired of remembering return dates every month? We handle the complete GST work — registration, monthly/quarterly returns, and reminders — so you never pay a late fee and your input credit never gets stuck.",
     benefits: [
       {
-        title: "Quick Registration",
-        description: "Get GSTIN with proper documentation and application support.",
+        title: "GST Number, Fast",
+        description:
+          "We prepare the documents properly the first time, so your GSTIN comes without back-and-forth.",
       },
       {
-        title: "Error-Free Returns",
-        description: "Accurate GSTR filing reduces penalties and mismatch issues.",
+        title: "Returns Without Errors",
+        description:
+          "Correct GSTR-1 and GSTR-3B filing — no mismatches, no penalties, no blocked input credit.",
       },
       {
-        title: "Compliance Tracking",
-        description: "Never miss due dates with planned filing schedules and reminders.",
+        title: "We Remember the Dates",
+        description:
+          "You get a reminder before every due date, and we file on time, every time.",
       },
       {
-        title: "Practical Support",
-        description: "Get clear advice on invoicing, input credit, and GST basics.",
+        title: "Straight Answers",
+        description:
+          "Billing, input credit, e-way bills — ask us anything, get an answer in simple words.",
       },
     ],
     includes: [
-      "GST registration application support",
-      "Document checklist and validation",
-      "GSTR-1 and GSTR-3B filing",
-      "Quarterly/annual GST compliance support",
-      "Basic reconciliation guidance",
-      "Late filing and penalty minimization guidance",
-      "GST profile amendment support",
+      "Complete GST registration (new GSTIN)",
+      "Document checklist & preparation",
+      "GSTR-1 & GSTR-3B filing every period",
+      "Quarterly & annual GST support",
+      "Matching your purchase & sales data",
+      "Help clearing old pending returns",
+      "Changes to your GST profile when needed",
     ],
     process: [
-      { step: 1, title: "Assess", description: "Check GST applicability and business category." },
-      { step: 2, title: "Register", description: "Prepare documents and submit GST application." },
-      { step: 3, title: "File", description: "Prepare and submit periodic GST returns on schedule." },
-      { step: 4, title: "Maintain", description: "Track compliance, amendments, and annual requirements." },
+      { step: 1, title: "Check", description: "We confirm if you need GST and which scheme suits you." },
+      { step: 2, title: "Register", description: "We prepare documents and get your GST number." },
+      { step: 3, title: "File", description: "Your returns go on time, every month or quarter." },
+      { step: 4, title: "Relax", description: "We track dates, credits, and notices — you run the business." },
     ],
     faqs: [
       {
-        question: "When is GST registration mandatory?",
+        question: "Do I need a GST number?",
         answer:
-          "GST registration is mandatory when turnover crosses threshold limits or for specific business types like interstate supply and e-commerce sellers.",
+          "GST is compulsory once your yearly turnover crosses the limit (₹40 lakh for goods, ₹20 lakh for services in most states), or if you sell on platforms like Amazon/Flipkart, or supply to other states. Not sure? Ask us — the check is free.",
       },
       {
-        question: "Do you only do registration or monthly filing too?",
+        question: "Do you only register, or also file every month?",
         answer:
-          "We provide both. You can start with GST registration and continue with monthly or quarterly return filing support.",
+          "Both. Many clients start with registration and then let us handle their monthly or quarterly returns — so they never have to track due dates again.",
       },
       {
-        question: "Can you handle pending GST filings?",
+        question: "My old returns are pending. Can you fix it?",
         answer:
-          "Yes, we can help clear pending returns and guide you on applicable late fees and compliance recovery steps.",
+          "Yes. We'll check your pending returns, tell you the exact late fees involved, and clear the backlog so your GST number stays active and safe.",
       },
     ],
   },
   "ca-compliance": {
     slug: "ca-compliance",
-    title: "Business CA Compliance",
-    headline: "Reliable CA Support for End-to-End Business Compliance",
+    title: "Business CA Services",
+    headline: "A CA Team for Your Business — On Call, All Year",
     description:
-      "We provide practical CA-backed support for business registrations, statutory filings, bookkeeping coordination, and routine compliance tasks so your business remains legally and financially organized.",
+      "Starting a company? Confused between proprietorship, partnership, and Pvt Ltd? Missing TDS and ROC deadlines? Our CA-backed team handles business registrations, bookkeeping, and all the yearly government filings — and explains everything in language you actually understand.",
     benefits: [
       {
-        title: "Single Compliance Partner",
-        description: "Get one team for recurring CA and statutory business tasks.",
+        title: "One Team, All Paperwork",
+        description:
+          "Registrations, filings, bookkeeping, TDS — handled by one team that knows your business.",
       },
       {
-        title: "Reduced Risk",
-        description: "Stay compliant with due-date tracking and documentation discipline.",
+        title: "No Missed Deadlines",
+        description:
+          "We maintain your compliance calendar and file everything on time — no penalties, no surprises.",
       },
       {
-        title: "Business Clarity",
-        description: "Understand your compliance obligations in simple language.",
+        title: "Simple Explanations",
+        description:
+          "We tell you what's needed and why, in plain words — not in legal language.",
       },
       {
-        title: "Scalable Support",
-        description: "Services adapt as your business grows from startup to expansion.",
+        title: "Grows With You",
+        description:
+          "From a one-person shop to a Pvt Ltd company — our support grows as your business grows.",
       },
     ],
     includes: [
-      "Business registration guidance (proprietorship/firm/company basics)",
-      "ROC and annual filing support (as applicable)",
-      "Basic bookkeeping and compliance coordination",
-      "TDS/TCS compliance guidance",
-      "Year-end compliance planning",
-      "Documentation and statutory checklist management",
-      "Liaison support for routine compliance matters",
+      "Business registration advice (proprietorship / firm / Pvt Ltd)",
+      "Company & LLP yearly filings (ROC)",
+      "Bookkeeping & accounts coordination",
+      "TDS deduction & return support",
+      "Year-end tax planning",
+      "All documents organised & tracked",
+      "Support for routine government notices",
     ],
     process: [
-      { step: 1, title: "Evaluate", description: "Review business structure and compliance obligations." },
-      { step: 2, title: "Plan", description: "Create a filing calendar and documentation workflow." },
-      { step: 3, title: "Execute", description: "Complete periodic filings and statutory tasks on time." },
-      { step: 4, title: "Review", description: "Monitor compliance status and improve financial discipline." },
+      { step: 1, title: "Review", description: "We understand your business type and what filings apply to you." },
+      { step: 2, title: "Calendar", description: "You get a clear list of every due date for the year." },
+      { step: 3, title: "File", description: "We complete each filing on time and keep records safely." },
+      { step: 4, title: "Advise", description: "Regular check-ins so your business stays clean and ready to grow." },
     ],
     faqs: [
       {
-        question: "Is this only for companies?",
+        question: "Is this only for registered companies?",
         answer:
-          "No. We support proprietors, partnerships, LLPs, and private limited companies based on applicable compliance requirements.",
+          "No. We support everyone — sole proprietors, partnerships, LLPs, and Pvt Ltd companies. The filings differ, but the peace of mind is the same.",
       },
       {
-        question: "Can you help with ongoing monthly compliance?",
+        question: "Can you handle my monthly compliance regularly?",
         answer:
-          "Yes, we offer recurring support plans for regular filings, tracking, and documentation follow-ups.",
+          "Yes. Most clients take a yearly support plan — we track every due date, do the filings, and send you a simple status update each month.",
       },
       {
-        question: "Do you assist with startup registrations too?",
+        question: "I'm starting a new business. Can you set everything up?",
         answer:
-          "Yes, we guide new businesses on registration choices and initial compliance setup.",
+          "Yes — this is the best time to talk to us. We'll suggest the right business structure for your plans and budget, complete the registrations, and set up GST and accounting from day one.",
       },
     ],
   },

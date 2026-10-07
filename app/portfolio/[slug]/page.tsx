@@ -35,7 +35,7 @@ export default async function CaseStudyPage({ params }: Props) {
 
       <section className="section-padding">
         <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
-          <Breadcrumb light items={[{ label: "Portfolio", href: "/portfolio" }, { label: study.client }]} />
+          <Breadcrumb items={[{ label: "Portfolio", href: "/portfolio" }, { label: study.client }]} />
 
           <div className="grid gap-12 lg:grid-cols-3">
             <div className="space-y-10 lg:col-span-2">

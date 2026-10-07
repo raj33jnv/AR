@@ -9,9 +9,8 @@ import FeaturedWork from "@/components/FeaturedWork";
 import PricingPreview from "@/components/PricingPreview";
 import Reveal, { StaggerContainer, StaggerItem } from "@/components/Reveal";
 import SectionHeading from "@/components/SectionHeading";
+import { FEATURE_ICONS } from "@/components/icons";
 import { SERVICES, DIFFERENTIATORS, PROCESS_STEPS, TESTIMONIALS } from "@/lib/constants";
-
-const DIFF_ICONS = ["🎯", "🔗", "📊", "💎"];
 
 export default function HomePage() {
   return (
@@ -21,13 +20,13 @@ export default function HomePage() {
       <StatsShowcase />
 
       <section className="section-padding relative">
-        <div className="absolute inset-0 dot-pattern opacity-40" />
+        <div className="dot-pattern absolute inset-0 opacity-40" />
         <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <Reveal>
             <SectionHeading
               eyebrow="What We Do"
-              title="Digital Services That Drive Results"
-              subtitle="Everything your business needs to grow — from Google rankings and social media to GST, ITR, and CA compliance support."
+              title="One Team for Everything Your Business Needs"
+              subtitle="From getting found on Google to filing your GST on time — stop juggling five different vendors. AshvaGrow handles it all."
             />
           </Reveal>
           <StaggerContainer className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
@@ -52,26 +51,26 @@ export default function HomePage() {
 
       <FeaturedWork />
 
-      <section className="section-padding relative overflow-hidden bg-primary noise-overlay">
-        <div className="absolute inset-0 grid-pattern opacity-20" />
-        <div className="absolute -right-40 top-0 h-96 w-96 rounded-full bg-accent/8 blur-[120px]" />
+      <section className="mesh-bg section-padding noise-overlay relative overflow-hidden">
+        <div className="absolute inset-0 grid-pattern" />
+        <div className="absolute -right-40 top-0 h-96 w-96 rounded-full bg-accent/10 blur-[120px]" />
         <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <Reveal>
             <SectionHeading
-              eyebrow="Why Us"
+              eyebrow="Why AshvaGrow"
               dark
-              title="Built for Indian Business Growth"
-              subtitle="We partner with local businesses to deliver real, measurable digital results — not vanity metrics."
+              title="Why Business Owners Choose Us"
+              subtitle="Real results you can see — more calls, more customers, and no missed deadlines."
             />
           </Reveal>
           <StaggerContainer className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-            {DIFFERENTIATORS.map((item, i) => (
+            {DIFFERENTIATORS.map((item) => (
               <StaggerItem key={item.title}>
                 <div className="glass shine card-hover group h-full rounded-2xl p-7">
-                  <span className="mb-5 flex h-14 w-14 items-center justify-center rounded-2xl bg-accent-light/10 text-2xl ring-1 ring-accent-light/15 transition-transform group-hover:scale-110">
-                    {DIFF_ICONS[i]}
+                  <span className="mb-5 flex h-13 w-13 items-center justify-center rounded-2xl bg-accent-light/10 p-3 text-accent-secondary ring-1 ring-accent-light/20 transition-transform group-hover:scale-110">
+                    {FEATURE_ICONS[item.icon]}
                   </span>
-                  <h3 className="font-display mb-2 text-lg text-white">{item.title}</h3>
+                  <h3 className="font-display mb-2 text-lg font-bold text-white">{item.title}</h3>
                   <p className="text-body-sm leading-relaxed text-slate-400">{item.description}</p>
                 </div>
               </StaggerItem>
@@ -86,7 +85,7 @@ export default function HomePage() {
             <SectionHeading
               eyebrow="Our Process"
               title="How We Work"
-              subtitle="A proven 4-step framework to take your business from invisible to unstoppable."
+              subtitle="Four simple steps — clear, quick, and stress-free from day one."
             />
           </Reveal>
           <div className="relative">
@@ -95,10 +94,10 @@ export default function HomePage() {
               {PROCESS_STEPS.map((step) => (
                 <StaggerItem key={step.step}>
                   <div className="relative text-center">
-                    <span className="relative z-10 mx-auto mb-6 flex h-20 w-20 items-center justify-center rounded-2xl bg-accent font-display text-2xl text-white shadow-lg shadow-accent/20 ring-4 ring-background">
+                    <span className="font-display relative z-10 mx-auto mb-6 flex h-20 w-20 items-center justify-center rounded-2xl bg-gradient-to-br from-accent-light to-accent text-2xl font-bold text-white shadow-lg shadow-accent/25 ring-4 ring-background">
                       {step.step}
                     </span>
-                    <h3 className="font-display mb-2 text-xl text-foreground">{step.title}</h3>
+                    <h3 className="font-display mb-2 text-xl font-bold text-foreground">{step.title}</h3>
                     <p className="text-body-sm text-muted">{step.description}</p>
                   </div>
                 </StaggerItem>
@@ -110,25 +109,20 @@ export default function HomePage() {
 
       <PricingPreview />
 
-      <section className="section-padding relative overflow-hidden">
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_rgba(99,102,241,0.08)_0%,_transparent_60%)]" />
+      <section className="section-padding relative overflow-hidden bg-surface/70">
+        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_var(--accent-glow)_0%,_transparent_60%)] opacity-60" />
         <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <Reveal>
             <SectionHeading
               eyebrow="Testimonials"
-              title="Loved by Local Businesses"
-              subtitle="Real stories from real clients across India."
+              title="Trusted by Business Owners Like You"
+              subtitle="Real stories from our clients in Ahmedabad — real shops, real numbers."
             />
           </Reveal>
-          <StaggerContainer className="grid gap-6 lg:grid-cols-2">
+          <StaggerContainer className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
             {TESTIMONIALS.map((t) => (
               <StaggerItem key={t.name}>
-                <TestimonialCard
-                  quote={t.quote}
-                  name={t.name}
-                  business={t.business}
-                  city={t.city}
-                />
+                <TestimonialCard quote={t.quote} name={t.name} business={t.business} city={t.city} />
               </StaggerItem>
             ))}
           </StaggerContainer>

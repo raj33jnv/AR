@@ -1,76 +1,59 @@
 "use client";
 
 import Link from "next/link";
-import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { useState, useEffect } from "react";
 import { NAV_LINKS, CONTACT } from "@/lib/constants";
 import ThemeToggle from "@/components/ThemeToggle";
+import Logo from "@/components/Logo";
+import { PhoneIcon } from "@/components/icons";
 
 export default function Header() {
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
-  const [isDark, setIsDark] = useState(false);
   const pathname = usePathname();
-  const isHome = pathname === "/";
-  const solid = !isHome || scrolled;
 
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 16);
+    const onScroll = () => setScrolled(window.scrollY > 24);
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
-    
-    // Check theme
-    const checkTheme = () => {
-      setIsDark(document.documentElement.classList.contains("dark"));
-    };
-    checkTheme();
-    
-    // Watch for theme changes
-    const observer = new MutationObserver(checkTheme);
-    observer.observe(document.documentElement, {
-      attributes: true,
-      attributeFilter: ["class"],
-    });
-    
-    return () => {
-      window.removeEventListener("scroll", onScroll);
-      observer.disconnect();
-    };
+    return () => window.removeEventListener("scroll", onScroll);
   }, []);
+
+  // Every page opens with a navy hero, so the header starts transparent
+  // with light text and becomes a solid, theme-aware bar after scrolling.
+  const solid = scrolled || open;
 
   return (
     <header
-      className={`sticky top-0 z-50 transition-all duration-300 ${
+      className={`sticky top-0 z-50 transition-[background-color,border-color,box-shadow] duration-300 ${
         solid
-          ? "border-b border-border bg-background/95 shadow-lg backdrop-blur-xl"
+          ? "border-b border-border bg-background/90 shadow-sm backdrop-blur-xl"
           : "border-b border-transparent bg-transparent"
       }`}
     >
-      <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-4 sm:px-6 lg:px-8">
-        <Link href="/" className="relative z-10 flex-shrink-0 transition-transform hover:scale-105">
-          <Image 
-            src={isDark ? "/logo-dark.svg" : "/logo.svg"} 
-            alt="AR Solutions - Smart Solutions. Real Results." 
-            width={300} 
-            height={80} 
-            priority 
-            className="h-16 w-auto sm:h-14"
-          />
+      <div className="mx-auto flex h-[72px] max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
+        <Link href="/" className="relative z-10 flex-shrink-0 rounded-lg" aria-label="AshvaGrow — Home">
+          {solid ? <Logo size={38} /> : <Logo size={38} onDark />}
         </Link>
 
-        <nav className="hidden items-center gap-1 lg:flex">
+        <nav className="hidden items-center gap-1 lg:flex" aria-label="Main navigation">
           {NAV_LINKS.map((link) => {
             const active = pathname === link.href;
             return (
               <Link
                 key={link.href}
                 href={link.href}
-                className={`rounded-lg px-4 py-2.5 text-sm font-semibold tracking-tight transition-all duration-200 ${
+                className={`rounded-lg px-3.5 py-2 text-sm font-semibold tracking-tight transition-colors duration-200 ${
                   active
-                    ? "bg-accent text-white shadow-lg shadow-accent/30"
-                    : "text-foreground/80 hover:bg-accent-pale hover:text-accent"
+                    ? solid
+                      ? "bg-accent-pale text-accent"
+                      : "bg-white/10 text-accent-light"
+                    : solid
+                      ? "text-foreground/75 hover:bg-surface hover:text-foreground"
+                      : "text-white/80 hover:bg-white/10 hover:text-white"
                 }`}
+                aria-current={active ? "page" : undefined}
               >
                 {link.label}
               </Link>
@@ -78,29 +61,34 @@ export default function Header() {
           })}
         </nav>
 
-        <div className="hidden items-center gap-3 lg:flex">
-          <ThemeToggle />
+        <div className="hidden items-center gap-2.5 lg:flex">
+          <ThemeToggle onDark={!solid} />
           <a
             href={CONTACT.phoneHref}
-            className="flex items-center gap-2 rounded-lg px-3 py-2 text-sm font-semibold text-accent transition-all hover:text-accent-hover hover:scale-105"
+            className={`flex items-center gap-2 rounded-lg px-3 py-2 text-sm font-semibold transition-colors ${
+              solid ? "text-foreground/80 hover:text-accent" : "text-white/90 hover:text-accent-light"
+            }`}
           >
-            <span className="flex h-9 w-9 items-center justify-center rounded-full bg-accent/10 transition-colors hover:bg-accent/20">
-              <PhoneIcon />
-            </span>
+            <PhoneIcon className="h-4 w-4" />
             <span className="hidden xl:inline tracking-tight">{CONTACT.phone}</span>
           </a>
-          <Link href="/contact" className="btn-primary">
+          <Link href="/contact" className="btn-primary !px-5 !py-2.5 text-sm">
             Free Consultation
           </Link>
         </div>
 
-        <div className="flex items-center gap-3 lg:hidden">
-          <ThemeToggle />
+        <div className="flex items-center gap-2 lg:hidden">
+          <ThemeToggle onDark={!solid} />
           <button
             type="button"
-            className="rounded-lg p-2 text-foreground transition-colors hover:bg-accent-pale hover:text-accent"
+            className={`rounded-lg p-2 transition-colors ${
+              solid
+                ? "text-foreground hover:bg-surface"
+                : "text-white hover:bg-white/10"
+            }`}
             onClick={() => setOpen(!open)}
-            aria-label="Toggle menu"
+            aria-label={open ? "Close menu" : "Open menu"}
+            aria-expanded={open}
           >
             {open ? <CloseIcon /> : <MenuIcon />}
           </button>
@@ -108,16 +96,16 @@ export default function Header() {
       </div>
 
       {open && (
-        <div className="border-t border-border bg-background/98 px-4 py-6 backdrop-blur-xl lg:hidden">
-          <nav className="flex flex-col gap-1">
+        <div className="border-t border-border bg-background px-4 pb-6 pt-3 shadow-lg lg:hidden">
+          <nav className="flex flex-col gap-1" aria-label="Mobile navigation">
             {NAV_LINKS.map((link) => (
               <Link
                 key={link.href}
                 href={link.href}
                 className={`rounded-lg px-4 py-3 text-sm font-semibold tracking-tight transition-colors ${
                   pathname === link.href
-                    ? "bg-accent text-white"
-                    : "text-foreground hover:bg-accent-pale hover:text-accent"
+                    ? "bg-accent-pale text-accent"
+                    : "text-foreground hover:bg-surface"
                 }`}
                 onClick={() => setOpen(false)}
               >
@@ -126,12 +114,12 @@ export default function Header() {
             ))}
             <a
               href={CONTACT.phoneHref}
-              className="mt-2 flex items-center gap-2 rounded-lg px-4 py-3 text-sm font-semibold text-accent"
+              className="mt-2 flex items-center gap-2.5 rounded-lg px-4 py-3 text-sm font-semibold text-accent"
             >
-              <PhoneIcon /> {CONTACT.phone}
+              <PhoneIcon className="h-4 w-4" /> {CONTACT.phone}
             </a>
             <Link href="/contact" className="btn-primary mt-3 text-center" onClick={() => setOpen(false)}>
-              Free Consultation
+              Get a Free Consultation
             </Link>
           </nav>
         </div>
@@ -140,17 +128,9 @@ export default function Header() {
   );
 }
 
-function PhoneIcon() {
-  return (
-    <svg className="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
-      <path strokeLinecap="round" strokeLinejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
-    </svg>
-  );
-}
-
 function MenuIcon() {
   return (
-    <svg className="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
+    <svg className="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
       <path strokeLinecap="round" strokeLinejoin="round" d="M4 6h16M4 12h16M4 18h16" />
     </svg>
   );
@@ -158,7 +138,7 @@ function MenuIcon() {
 
 function CloseIcon() {
   return (
-    <svg className="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
+    <svg className="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
       <path strokeLinecap="round" strokeLinejoin="round" d="M6 18L18 6M6 6l12 12" />
     </svg>
   );

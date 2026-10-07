@@ -99,4 +99,4 @@ Check your Google Business insights monthly:
 
 ## Get Professional Help
 
-Setting up a Google Business Profile is free, but optimizing it for maximum visibility takes expertise. AR Business Solutions specializes in Google Business Profile setup and management for Indian businesses. [Learn more](/services/google-business) or [contact us](/contact).
+Setting up a Google Business Profile is free, but optimizing it for maximum visibility takes expertise. AshvaGrow specializes in Google Business Profile setup and management for Indian businesses. [Learn more](/services/google-business) or [contact us](/contact).

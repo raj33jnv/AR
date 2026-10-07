@@ -1,11 +1,14 @@
-# AR Business Solutions — Company Website
+# AshvaGrow — Company Website
 
-Professional, SEO-optimized website for **AR Business Solutions** — a digital agency helping local Indian businesses grow with SEO, website development, social media management, Google Business profiles, and complete digital marketing.
+Professional, SEO-optimized website for **AshvaGrow** — a digital growth & compliance partner helping Indian businesses with SEO, website development, social media management, Google Business profiles, ITR filing, GST registration, and CA compliance support.
+
+*Ashva* (अश्व) is Sanskrit for *horse* — strength, speed, and forward momentum, reflected in the horse-mark logo and the navy + orange brand palette.
 
 ## Tech Stack
 
 - **Next.js 16** (App Router) with TypeScript
-- **Tailwind CSS 4** for styling
+- **Tailwind CSS 4** for styling (design tokens in `app/globals.css`)
+- **Framer Motion** for scroll reveals and hero animation
 - **Markdown blog** with gray-matter for content
 - Static generation for performance and SEO
 
@@ -36,16 +39,17 @@ npm start
 1. Push this project to GitHub
 2. Go to [vercel.com](https://vercel.com) and import the repository
 3. Vercel auto-detects Next.js — click Deploy
-4. Connect your custom domain (e.g., `arbusinessolutions.in`) in Vercel project settings
+4. Connect your custom domain in Vercel project settings, then update `SITE.url` in `lib/constants.ts`
 
 ## Project Structure
 
 ```
-app/                  # Pages (App Router)
-components/           # Reusable UI components
+app/                  # Pages (App Router) + icon.png / apple-icon.png favicons
+components/           # Reusable UI components (Logo, icons, cards, sections)
 content/blog/         # Blog posts (Markdown with frontmatter)
 lib/                  # Constants, data, SEO helpers
-public/               # Logo, favicon, OG image
+public/brand/         # Logo marks (light & dark background variants)
+public/og-image.png   # Social sharing image
 ```
 
 ## Pages
@@ -62,6 +66,21 @@ public/               # Logo, favicon, OG image
 | Blog | `/blog` |
 | Blog Post | `/blog/[slug]` |
 | Contact | `/contact` |
+| Privacy Policy | `/privacy-policy` |
+| Terms of Service | `/terms` |
+
+## Brand System
+
+Design tokens live in [`app/globals.css`](app/globals.css):
+
+- **Navy** `#10202F` — primary brand ink (heroes, footer, dark sections)
+- **Orange** `#F08016` / **Amber** `#FFA23D` — accent (CTAs, highlights)
+- **Fonts** — Plus Jakarta Sans (headings) + Inter (body)
+- Light & dark themes via the `.dark` class (toggle in the header)
+
+Logo variants in `public/brand/`:
+- `logo-mark.png` — for white/light backgrounds
+- `logo-mark-dark.png` — white-knockout version for navy/dark backgrounds
 
 ## Updating Content
 
@@ -97,14 +116,14 @@ Edit [`lib/portfolio-data.ts`](lib/portfolio-data.ts) to add or update case stud
 
 Before launching with real business details, replace these placeholders:
 
-- [ ] **Phone number** — update `CONTACT.phone` and `CONTACT.phoneHref` in `lib/constants.ts`
-- [ ] **Email address** — update `CONTACT.email` and `CONTACT.emailHref`
-- [ ] **Business location** — update `CONTACT.location` and `CONTACT.serviceArea`
-- [ ] **Domain** — update `SITE.url` in `lib/constants.ts` to your actual domain
-- [ ] **Social media links** — update `SOCIAL_LINKS` in `lib/constants.ts`
+- [x] **Domain** — `ashvagrow.com` (confirmed)
+- [x] **Email address** — `ashvagrow@gmail.com` (confirmed)
+- [ ] **Phone number** — confirm `CONTACT.phone` and `CONTACT.phoneHref`
+- [ ] **Social media links** — update `SOCIAL_LINKS` in `lib/constants.ts` (currently `#`)
 - [ ] **Pricing** — confirm INR amounts in `PRICING_TIERS`
-- [ ] **Testimonials** — replace placeholder quotes with real client feedback
-- [ ] **Team section** — add real names, photos, and bios
+- [x] **Testimonials** — real clients: Dhyana Auto & Service Centre, Frankie Express, Hello Kids Toys & Cycle
+- [ ] **Team section** — add real names, photos, and bios in `TEAM`
+- [x] **Case studies** — real client work in `lib/portfolio-data.ts`
 - [ ] **Google Search Console** — submit sitemap at `yourdomain.com/sitemap.xml`
 - [ ] **Google Business Profile** — create and verify your own business listing
 - [ ] **Google Analytics** — add GA4 tracking code (optional enhancement)
@@ -114,8 +133,9 @@ Before launching with real business details, replace these placeholders:
 - Unique metadata per page
 - JSON-LD structured data (Organization, LocalBusiness, Service, FAQPage)
 - Auto-generated `sitemap.xml` and `robots.txt`
-- Open Graph and Twitter card meta tags
-- Mobile-first responsive design with click-to-call
+- Open Graph and Twitter card meta tags (`public/og-image.png`)
+- Favicon + Apple touch icon generated from the logo
+- Mobile-first responsive design with click-to-call and WhatsApp
 
 ## Scripts
 
@@ -128,4 +148,4 @@ Before launching with real business details, replace these placeholders:
 
 ## License
 
-Private — AR Business Solutions. All rights reserved.
+Private — AshvaGrow. All rights reserved.

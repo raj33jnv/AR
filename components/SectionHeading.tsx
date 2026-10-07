@@ -26,15 +26,9 @@ export default function SectionHeading({
           {eyebrow}
         </span>
       )}
-      <h2
-        className={`text-display-lg font-display ${
-          dark ? "text-white" : "text-foreground"
-        }`}
-      >
-        {title}
-      </h2>
+      <h2 className={`text-display-lg ${dark ? "text-white" : "text-foreground"}`}>{title}</h2>
       <div
-        className={`mt-4 h-px w-12 bg-gradient-to-r from-accent to-accent-secondary/40 ${
+        className={`mt-4 h-1 w-14 rounded-full bg-gradient-to-r from-accent-light to-accent-secondary ${
           centered ? "mx-auto" : ""
         }`}
       />
@@ -59,48 +53,36 @@ type PageHeaderProps = {
 
 export function PageHeader({ title, description, eyebrow }: PageHeaderProps) {
   return (
-    <section className="relative -mt-[65px] overflow-hidden mesh-bg pt-[65px]">
-      <div className="absolute inset-0 grid-pattern opacity-40" />
-      <div className="absolute -right-20 top-0 h-64 w-64 rounded-full bg-accent/15 blur-[80px]" />
+    <section className="hero-offset mesh-bg relative overflow-hidden">
+      <div className="absolute inset-0 grid-pattern" />
+      <div className="absolute -right-20 top-0 h-64 w-64 rounded-full bg-accent/15 blur-[90px]" />
 
-      <div className="relative mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-20 lg:px-8">
-        {eyebrow && <span className="eyebrow eyebrow-light mb-4">{eyebrow}</span>}
-        <h1 className="text-display-lg font-display max-w-3xl text-white">{title}</h1>
+      <div className="relative mx-auto max-w-7xl px-4 py-14 sm:px-6 sm:py-20 lg:px-8">
+        {eyebrow && <span className="eyebrow eyebrow-light mb-5">{eyebrow}</span>}
+        <h1 className="text-display-lg max-w-3xl text-white">{title}</h1>
         <p className="text-lead mt-5 max-w-2xl text-slate-300">{description}</p>
       </div>
 
-      <div className="absolute bottom-0 left-0 right-0">
-        <svg viewBox="0 0 1440 40" fill="none" className="w-full" preserveAspectRatio="none">
-          <path d="M0 40V20C360 40 720 0 1080 20C1260 30 1380 35 1440 20V40H0Z" fill="var(--background)" />
-        </svg>
-      </div>
+      <div className="absolute bottom-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-accent/50 to-transparent" />
     </section>
   );
 }
 
-export function Breadcrumb({
-  items,
-  light = false,
-}: {
-  items: { label: string; href?: string }[];
-  light?: boolean;
-}) {
+export function Breadcrumb({ items }: { items: { label: string; href?: string }[] }) {
   return (
-    <nav className="mb-6 flex flex-wrap items-center gap-1 text-sm" aria-label="Breadcrumb">
+    <nav className="mb-8 flex flex-wrap items-center gap-1.5 text-sm" aria-label="Breadcrumb">
       {items.map((item, i) => (
-        <span key={item.label} className="flex items-center gap-1">
-          {i > 0 && <span className={light ? "text-slate-300" : "text-slate-500"}>/</span>}
+        <span key={item.label} className="flex items-center gap-1.5">
+          {i > 0 && <span className="text-muted/60">/</span>}
           {item.href ? (
             <Link
               href={item.href}
-              className={`font-medium transition-colors hover:text-accent ${
-                light ? "text-muted hover:text-accent" : "text-slate-400 hover:text-accent-light"
-              }`}
+              className="font-medium text-muted transition-colors hover:text-accent"
             >
               {item.label}
             </Link>
           ) : (
-            <span className={`font-medium ${light ? "text-foreground" : "text-white"}`}>{item.label}</span>
+            <span className="font-semibold text-foreground">{item.label}</span>
           )}
         </span>
       ))}

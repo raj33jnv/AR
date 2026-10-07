@@ -6,6 +6,7 @@ export function getOrganizationSchema() {
     "@type": "Organization",
     name: SITE.name,
     url: SITE.url,
+    logo: `${SITE.url}/brand/logo-mark.png`,
     description: SITE.description,
     email: CONTACT.email,
     telephone: CONTACT.phone,
@@ -24,6 +25,7 @@ export function getLocalBusinessSchema() {
     name: SITE.name,
     description: SITE.description,
     url: SITE.url,
+    image: `${SITE.url}/brand/logo-mark.png`,
     telephone: CONTACT.phone,
     email: CONTACT.email,
     address: {
