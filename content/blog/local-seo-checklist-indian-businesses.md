@@ -1,82 +1,86 @@
 ---
 title: "Local SEO Checklist for Indian Small Businesses"
-description: "A step-by-step local SEO checklist to help your business rank in Google search and Maps across India."
+description: "The working checklist we use on client projects — everything a local Indian business needs to rank in Google search and Maps."
 date: "2026-01-05"
 category: "SEO Tips"
 readTime: "7 min read"
 ---
 
-Local SEO is the most cost-effective marketing channel for Indian small businesses. Unlike paid ads that stop working when you stop paying, local SEO builds lasting visibility. Use this checklist to get started.
+This is, more or less, the actual checklist we run through when a new client signs up. Nothing on it is secret — local SEO isn't magic, it's housekeeping done consistently. The reason it works as a service is that most business owners don't have the time, and most of their competitors give up by month two.
 
-## On-Page SEO
+If you'd rather do it yourself, here's the list. Work top to bottom.
 
-- [ ] Include city name in page titles (e.g., "Best Dentist in Pune | Sharma Dental")
-- [ ] Add location to meta descriptions
-- [ ] Use city/neighborhood names naturally in content
-- [ ] Create a dedicated location or contact page
-- [ ] Add LocalBusiness schema markup
-- [ ] Ensure fast page load speed (under 3 seconds)
-- [ ] Make website mobile-friendly
+## On-page basics (your website)
+
+- [ ] City name in your page titles — "Best Dentist in Pune | Sharma Dental", not just "Home"
+- [ ] Location mentioned in meta descriptions
+- [ ] City and neighbourhood names used naturally in your content (naturally — if it reads like a robot wrote it, rewrite it)
+- [ ] A proper contact page with address, phone, and an embedded map
+- [ ] LocalBusiness schema markup
+- [ ] Pages loading in under 3 seconds on a phone — test on your own mobile data, not office Wi-Fi
+- [ ] Everything usable on a small screen
 
 ## Google Business Profile
 
-- [ ] Claim and verify your profile
-- [ ] Choose accurate primary and secondary categories
-- [ ] Add complete business information
-- [ ] Upload 10+ high-quality photos
-- [ ] Post weekly Google updates
-- [ ] Respond to all reviews within 48 hours
-- [ ] Enable messaging
+- [ ] Profile claimed and verified
+- [ ] The most specific primary category you can find
+- [ ] Every field completed — most profiles we audit are half empty, which is your opportunity
+- [ ] 10+ genuine photos
+- [ ] One post a week
+- [ ] Every review answered within a couple of days
+- [ ] Messaging switched on
 
-## Reviews & Reputation
+## Reviews
 
-- [ ] Ask customers for Google reviews after service
-- [ ] Send review link via WhatsApp
-- [ ] Respond professionally to negative reviews
-- [ ] Aim for 4.5+ star average
-- [ ] Display reviews on your website
+- [ ] A fixed habit of asking happy customers — right after the bill is the best moment
+- [ ] Your direct review link saved as a WhatsApp quick-reply
+- [ ] Negative reviews answered calmly (your reply is for the next hundred readers, not the complainer)
+- [ ] 4.5★ average or better as the goal
+- [ ] Best reviews displayed on your website too
 
-## Local Citations & Directories
+## Listings elsewhere
 
-- [ ] List on Justdial with consistent NAP
-- [ ] List on Sulekha
-- [ ] List on IndiaMART (if applicable)
-- [ ] Create/update Facebook Business Page
-- [ ] Ensure NAP consistency everywhere
+- [ ] Justdial, Sulekha, IndiaMART (where it fits your trade)
+- [ ] Facebook and Instagram business pages
+- [ ] The same name, address, and phone number *everywhere* — Google cross-checks, and disagreements cost you trust
 
-## Content & Links
+One war story: we once traced a client's stuck rankings to an old directory listing showing their shop address from before they moved. One correction, and things started moving within weeks. Check your old listings.
 
-- [ ] Write blog posts targeting local keywords
-- [ ] Create location-specific landing pages
-- [ ] Get listed in local business associations
-- [ ] Partner with complementary local businesses
-- [ ] Get featured in local news or blogs
+## Content and local links
 
-## Technical SEO
+- [ ] Blog posts answering what your customers actually ask you across the counter
+- [ ] A page per area you serve, if you serve several
+- [ ] Membership listings — trade associations, market associations
+- [ ] Tie-ups with nearby complementary businesses (the tailor recommends the boutique, the boutique recommends the tailor)
+- [ ] Any local press or community mentions you can earn
 
-- [ ] Submit sitemap to Google Search Console
-- [ ] Fix broken links and 404 errors
-- [ ] Use HTTPS (SSL certificate)
-- [ ] Optimize images (compress, add alt text)
-- [ ] Check mobile usability in Search Console
+## Technical
 
-## Tracking & Measurement
+- [ ] Sitemap submitted in Google Search Console
+- [ ] Broken links fixed
+- [ ] HTTPS (the padlock)
+- [ ] Images compressed, with alt text
+- [ ] Mobile usability report in Search Console showing zero errors
 
-- [ ] Set up Google Analytics 4
-- [ ] Set up Google Search Console
-- [ ] Track keyword rankings monthly
-- [ ] Monitor Google Business insights
-- [ ] Track phone calls and form submissions
+## Measurement
 
-## Timeline Expectations
+- [ ] Google Analytics installed
+- [ ] Search Console connected
+- [ ] Rankings checked monthly — not daily; daily checking only raises blood pressure
+- [ ] Business Profile insights reviewed monthly
+- [ ] Calls and enquiries counted, because that's the number that matters
 
-| Timeframe | Expected Results |
+## What to expect, and when
+
+| Timeframe | What usually happens |
 |-----------|-----------------|
-| Month 1 | Profile optimized, citations built |
-| Month 2–3 | Improved Maps visibility, first ranking gains |
-| Month 4–6 | Page 1 rankings for local keywords |
-| Month 6+ | Consistent leads from organic search |
+| Month 1 | Profile complete, listings cleaned up |
+| Month 2–3 | Maps visibility improves, first ranking movement |
+| Month 4–6 | Page 1 for your main local keywords |
+| Month 6+ | Steady enquiries without ad spend |
 
-## Need Expert Help?
+These timelines come from our own client work, not a textbook. Crowded markets (food, salons) run slower; niche trades run faster.
 
-Local SEO requires consistency and expertise. AshvaGrow helps Indian businesses rank on Google with proven local SEO strategies. [Explore our SEO services](/services/seo) or [book a free consultation](/contact).
+## If the list feels like a second job
+
+That's because it is one — and it's ours. AshvaGrow runs this entire checklist, every month, for businesses across India. Our clients' results are [public and verifiable](/portfolio). [See the SEO service](/services/seo) or [book a free consultation](/contact) and we'll tell you honestly how much of this you can skip.

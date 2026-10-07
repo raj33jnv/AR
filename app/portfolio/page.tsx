@@ -3,12 +3,14 @@ import Link from "next/link";
 import { PageHeader } from "@/components/SectionHeading";
 import CTABanner from "@/components/CTABanner";
 import { CASE_STUDIES } from "@/lib/portfolio-data";
+import { pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Portfolio",
+export const metadata: Metadata = pageMetadata({
+  title: "Client Results — Real Case Studies from Ahmedabad",
   description:
-    "See how AshvaGrow has helped Indian businesses grow with SEO, websites, and digital marketing.",
-};
+    "A bike garage ranking #1 on Google Maps, a 4.9★ food outlet, a toy shop parents find first — see what AshvaGrow did for real Ahmedabad businesses.",
+  path: "/portfolio",
+});
 
 export default function PortfolioPage() {
   return (

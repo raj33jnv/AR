@@ -4,12 +4,14 @@ import { PageHeader } from "@/components/SectionHeading";
 import ServiceCard from "@/components/ServiceCard";
 import CTABanner from "@/components/CTABanner";
 import { SERVICES, CONTACT } from "@/lib/constants";
+import { pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Our Services",
+export const metadata: Metadata = pageMetadata({
+  title: "Our Services: SEO, Websites, Social Media, GST & ITR",
   description:
-    "Explore AshvaGrow services: SEO, website development, social media management, Google Business profile management, ITR filing, GST registration, and business CA compliance support.",
-};
+    "Eight services under one roof — Google ranking (SEO), website development, social media, Google Business Profile, digital marketing, ITR filing, GST, and CA support.",
+  path: "/services",
+});
 
 export default function ServicesPage() {
   return (

@@ -3,12 +3,14 @@ import Link from "next/link";
 import { PageHeader } from "@/components/SectionHeading";
 import CTABanner from "@/components/CTABanner";
 import { getAllPosts } from "@/lib/blog";
+import { pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Blog",
+export const metadata: Metadata = pageMetadata({
+  title: "Blog — Simple Marketing & Tax Tips for Business Owners",
   description:
-    "SEO tips, social media guides, and digital marketing insights for Indian businesses from AshvaGrow.",
-};
+    "Practical guides on Google ranking, Google Business Profile, social media, and websites — written in plain language for busy Indian business owners.",
+  path: "/blog",
+});
 
 export default function BlogPage() {
   const posts = getAllPosts();

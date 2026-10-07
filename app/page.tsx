@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import ServiceCard from "@/components/ServiceCard";
 import TestimonialCard from "@/components/TestimonialCard";
@@ -11,6 +12,17 @@ import Reveal, { StaggerContainer, StaggerItem } from "@/components/Reveal";
 import SectionHeading from "@/components/SectionHeading";
 import { FEATURE_ICONS } from "@/components/icons";
 import { SERVICES, DIFFERENTIATORS, PROCESS_STEPS, TESTIMONIALS } from "@/lib/constants";
+import { pageMetadata } from "@/lib/seo";
+
+export const metadata: Metadata = {
+  ...pageMetadata({
+    title: "Digital Marketing & CA Services in Ahmedabad",
+    description:
+      "More customers from Google, a website that works, and GST & ITR filed on time. AshvaGrow is a marketing + CA team in Ahmedabad working with businesses across India.",
+    path: "/",
+  }),
+  title: { absolute: "AshvaGrow — Digital Marketing & CA Services in Ahmedabad" },
+};
 
 export default function HomePage() {
   return (

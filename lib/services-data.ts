@@ -1,6 +1,9 @@
 export type ServiceDetail = {
   slug: string;
   title: string;
+  /** <title> tag base — "| AshvaGrow" is appended by the layout template. */
+  metaTitle: string;
+  metaDescription: string;
   headline: string;
   description: string;
   benefits: { title: string; description: string }[];
@@ -13,489 +16,512 @@ export const SERVICE_DETAILS: Record<string, ServiceDetail> = {
   seo: {
     slug: "seo",
     title: "SEO Services",
+    metaTitle: "SEO Services in Ahmedabad — Rank Higher on Google",
+    metaDescription:
+      "Our client's bike garage ranks #1 for 'garage near me for bike' in his area. Honest SEO that brings customers from Google — clear monthly reports, fair prices.",
     headline: "Come Up First When Customers Search on Google",
     description:
-      "When someone types 'best salon near me' or 'wholesale cloth market in Ahmedabad', the businesses on top get the calls. SEO is the work that puts your business there — without paying for every click. We do it step by step and show you the progress every month.",
+      "Type 'best salon near me' or 'wholesale cloth market Ahmedabad' into Google. The shops at the top get the calls; everyone else waits. SEO is the slow, steady work that puts your business up there without paying for every click. One of our clients, a small bike garage, now sits at #1 for 'garage near me for bike' in his area — above garages three times his size. That took a few months of proper work, not tricks. We do the same for you and show the progress in a simple report every month.",
     benefits: [
       {
         title: "Be Visible in Your City",
         description:
-          "Come up on top in Google and Google Maps when people in your area search for what you sell.",
+          "When people in your area search for what you sell, your name should be the first one they see. That is the whole job, and we measure ourselves on it.",
       },
       {
-        title: "The Right Keywords",
+        title: "The Words Customers Actually Type",
         description:
-          "We find the exact words your customers type — and make your business show up for them.",
+          "Nobody searches for 'premium culinary experiences'. They search 'thali near me'. We find the real phrases and build your pages around them.",
       },
       {
-        title: "A Faster, Better Website",
+        title: "A Site Google Can Trust",
         description:
-          "We fix slow loading, mobile problems, and technical issues that push your site down on Google.",
+          "Slow loading, broken pages, and messy mobile layouts quietly pull rankings down. We fix all of it.",
       },
       {
-        title: "Free, Ongoing Customers",
+        title: "Customers Without a Daily Ad Budget",
         description:
-          "Unlike ads, SEO keeps working — customers keep finding you without paying for every click.",
+          "Ads stop the moment you stop paying. A page that ranks keeps bringing enquiries month after month, free.",
       },
     ],
     includes: [
-      "Full check-up of your current Google presence",
-      "Keyword research for your business & city",
-      "Website page improvements (titles, content, speed)",
-      "Google Maps & local search optimization",
-      "Simple monthly report — rankings, visits, calls",
-      "A look at what your competitors are doing",
-      "Content ideas that bring customers",
+      "Full check-up of where your business stands on Google today",
+      "Keyword research for your services and your city",
+      "Page-by-page improvements — titles, content, speed",
+      "Google Maps and local search optimization",
+      "A plain-language report every month: rankings, visits, calls",
+      "A look at what your top competitors are doing",
+      "Content ideas that actually bring customers",
     ],
     process: [
-      { step: 1, title: "Check", description: "We see where your business stands on Google today." },
-      { step: 2, title: "Plan", description: "We pick the keywords and pages that will bring customers." },
-      { step: 3, title: "Improve", description: "We fix and improve your website and Google listing." },
-      { step: 4, title: "Report", description: "Every month you see what improved, in simple language." },
+      { step: 1, title: "Check", description: "We see exactly where you stand on Google today — the good and the gaps." },
+      { step: 2, title: "Plan", description: "We pick the keywords and pages worth fighting for in your market." },
+      { step: 3, title: "Improve", description: "Fixes and new content go live on your website and Google listing." },
+      { step: 4, title: "Report", description: "Each month you see what moved, in words, not jargon." },
     ],
     faqs: [
       {
         question: "How long before I see results?",
         answer:
-          "Most businesses see clear improvement in 2–3 months. Very competitive keywords can take 4–6 months to reach the top. SEO is slow to start but keeps giving results for years.",
+          "Expect visible movement in 2–3 months and strong positions in 4–6 for competitive keywords. SEO is like a shop's reputation — slow to build, but it keeps paying you back for years. Anyone promising page 1 in a week is selling you something else.",
       },
       {
         question: "Do you guarantee the #1 position?",
         answer:
-          "No honest agency can guarantee #1 on Google — Google decides that. What we guarantee is proper work, steady improvement, and a clear report every month.",
+          "No, and please be careful with anyone who does — Google decides rankings, not agencies. What we promise is honest work, steady improvement, and a report you can actually read. Our clients' results speak for the method.",
       },
       {
-        question: "My business is small. Is SEO worth it for me?",
+        question: "My business is small. Is SEO really worth it for me?",
         answer:
-          "Yes — especially for small businesses. Ranking for searches in your own area is one of the cheapest ways to get regular customers without spending on ads daily.",
+          "Small businesses often gain the most. You don't need to beat all of India — just the ten shops near you. Ranking for searches in your own area costs far less than running ads every day, and the customers it brings are already nearby and ready to buy.",
       },
     ],
   },
   "website-development": {
     slug: "website-development",
     title: "Website Development",
+    metaTitle: "Website Design & Development in Ahmedabad",
+    metaDescription:
+      "Fast, mobile-first business websites with call and WhatsApp buttons built in. Designed, built, and maintained by AshvaGrow — typically live in 2–4 weeks.",
     headline: "A Website That Brings You Customers, Not Just Compliments",
     description:
-      "Today, customers check your website before they call you. We build clean, fast websites that open perfectly on every mobile phone, show what you offer clearly, and make it easy for customers to call or WhatsApp you. Design, development, and maintenance — all handled by us.",
+      "Before customers call you, they check you out online. A good website answers their three questions in ten seconds: what do you do, can I trust you, how do I contact you. We build clean, fast sites that open properly on every phone, load before the customer loses patience, and put a call button and a WhatsApp button right where thumbs expect them. You get the design approved before we build, training after we launch, and maintenance so you never have to think about it.",
     benefits: [
       {
-        title: "Perfect on Mobile",
+        title: "Built for Phones First",
         description:
-          "Most of your customers will open your site on a phone. It will look and work perfectly there.",
+          "Most of your visitors will arrive on a mobile phone, many on ordinary data connections. Your site will look sharp and load fast for exactly those people.",
       },
       {
-        title: "Fast & Google-Ready",
+        title: "Ready to Rank",
         description:
-          "Quick loading and built the way Google likes — so your site can rank well from day one.",
+          "Clean code, proper page titles, quick loading — the technical base Google looks for is built in from day one, not patched on later.",
       },
       {
-        title: "Easy for You to Update",
+        title: "You Stay in Control",
         description:
-          "Change prices, photos, or offers yourself — no technical knowledge needed. We teach you how.",
+          "Change a price, swap a photo, add an offer — yourself, from your phone if you like. We teach you how in one short session.",
       },
       {
-        title: "We Maintain It",
-        description:
-          "Updates, backups, and security are on us. You focus on your business, not on the website.",
+        title: "We Keep It Running",
+        description: "Updates, backups, security — our problem, not yours.",
       },
     ],
     includes: [
-      "Design made for your business (not a copy-paste template)",
+      "A design made for your business, approved by you before we build",
       "Up to 10 pages",
-      "Call, WhatsApp & enquiry form buttons",
-      "Google Analytics — see how many people visit",
-      "SSL (the secure lock sign) & hosting setup",
+      "Call, WhatsApp, and enquiry form buttons",
+      "Google Analytics, so you can see your visitors",
+      "SSL (the padlock sign) and hosting setup in your name",
       "Basic SEO setup included",
       "30 days of free support after launch",
     ],
     process: [
-      { step: 1, title: "Understand", description: "We learn about your business, customers, and what you want." },
-      { step: 2, title: "Design", description: "You see the design first and approve it before we build." },
-      { step: 3, title: "Build", description: "We develop the site and test it on all phones and browsers." },
-      { step: 4, title: "Launch", description: "Your site goes live. We train you and stay available for help." },
+      { step: 1, title: "Understand", description: "A conversation about your business, your customers, and what the site must do." },
+      { step: 2, title: "Design", description: "You see and approve the look before a single line is built." },
+      { step: 3, title: "Build", description: "We develop it and test on real phones, not just a designer's laptop." },
+      { step: 4, title: "Launch", description: "The site goes live, you get trained, and we stay reachable." },
     ],
     faqs: [
       {
         question: "How many days does a website take?",
         answer:
-          "A standard business website takes 2–4 weeks. Bigger projects with special features can take 6–8 weeks. We give you a clear timeline before starting.",
+          "A standard business site is usually live in 2–4 weeks. If you need special features — online ordering, booking systems, a big catalogue — plan for 6–8 weeks. You'll get a clear timeline in writing before we start.",
       },
       {
         question: "Can I update the website myself?",
         answer:
-          "Yes. We set it up so you can change text, photos, and prices easily — and we give you a short training session on WhatsApp or a call.",
+          "Yes, and we insist you learn — it's your site. Changing text, photos, and prices is about as hard as posting on Instagram. One short training call covers it, and we're on WhatsApp if you ever get stuck.",
       },
       {
-        question: "What about domain and hosting?",
+        question: "What about the domain and hosting?",
         answer:
-          "We help you buy your domain (like yourshop.com) and set up good, affordable hosting in your own name — so everything always belongs to you.",
+          "We help you buy your domain (like yourshop.com) and set up reliable, affordable hosting — registered in your name, paid from your account. The site belongs to you completely, not to us. Plenty of agencies keep these in their own name; we think that's wrong.",
       },
     ],
   },
   "social-media": {
     slug: "social-media",
     title: "Social Media Management",
+    metaTitle: "Social Media Management for Indian Businesses",
+    metaDescription:
+      "We design, write, and post for your Instagram and Facebook — 12 to 20 posts a month, festival creatives, replies handled. You approve everything on WhatsApp.",
     headline: "Stay Active on Instagram & Facebook — Without Lifting a Finger",
     description:
-      "Customers trust a business whose Instagram and Facebook look fresh and active. But posting regularly is hard when you're busy running the business. We design the posts, write the captions, post them on time, and reply to comments — you just approve on WhatsApp.",
+      "Customers judge a business by its Instagram the way they once judged it by its shopfront. Dead page, dead shop — that's the assumption. The trouble is, you have a business to run; designing posts at midnight isn't the plan. So send us photos from your shop on WhatsApp and we'll do the rest: design the creatives, write the captions, post on schedule, and reply to the comments. You approve everything first. Your pages stay alive, and you stay free.",
     benefits: [
       {
-        title: "Regular Posting",
+        title: "Posting That Never Stops",
         description:
-          "Festivals, offers, new stock, behind-the-scenes — your pages stay active every week.",
+          "New stock, festival wishes, offers, behind-the-scenes — something good goes up every week, without fail.",
       },
       {
-        title: "A Brand People Remember",
+        title: "A Look People Remember",
         description:
-          "Same colours, same style, professional look — your business starts looking like a brand.",
+          "Consistent colours, clean design, your logo where it belongs. Within a month, your page starts looking like a brand, not a bulletin board.",
       },
       {
-        title: "More Followers, Real Ones",
+        title: "Reach in Your Own Area",
         description:
-          "We grow your reach with content people in your area actually want to see and share.",
+          "Followers from your city who can actually walk in — not random accounts that inflate a number.",
       },
       {
-        title: "Enquiries, Not Just Likes",
+        title: "Posts That Ask for Business",
         description:
-          "Every post has a purpose — making people visit, call, or message your business.",
+          "Every creative has a job: make someone save it, share it, or message you. Likes are nice; enquiries pay rent.",
       },
     ],
     includes: [
-      "Page setup & professional profile makeover",
-      "Monthly content plan (you approve it first)",
+      "Page setup and a professional profile makeover",
+      "A monthly content plan, approved by you first",
       "12–20 designed posts every month",
-      "Festival & offer creatives",
-      "Replying to comments & messages",
-      "Hashtags & trends that fit your business",
-      "Simple monthly report — reach, followers, enquiries",
+      "Festival and offer creatives (Diwali, Holi, year-end — all covered)",
+      "Replies to comments and messages",
+      "Hashtags and trends that fit your business",
+      "A simple monthly report: reach, followers, enquiries",
     ],
     process: [
-      { step: 1, title: "Review", description: "We study your current pages and your competitors' pages." },
-      { step: 2, title: "Plan", description: "We make a monthly content plan and share it for approval." },
-      { step: 3, title: "Post", description: "We design, write, and post — consistently, on schedule." },
-      { step: 4, title: "Improve", description: "We see what people liked and do more of what works." },
+      { step: 1, title: "Review", description: "We study your pages and your competitors' pages — what's working, what's missing." },
+      { step: 2, title: "Plan", description: "A month's content plan lands on your WhatsApp for approval." },
+      { step: 3, title: "Post", description: "We design, write, and publish on schedule." },
+      { step: 4, title: "Improve", description: "Whatever got the best response, we do more of it." },
     ],
     faqs: [
       {
         question: "Which platforms do you handle?",
         answer:
-          "Instagram, Facebook, and LinkedIn. We'll suggest which ones matter for YOUR business — a boutique needs Instagram, a B2B supplier may need LinkedIn.",
+          "Instagram, Facebook, and LinkedIn. We'll tell you honestly which ones matter for YOUR business — a boutique lives on Instagram, a machine-parts supplier probably needs LinkedIn, and almost nobody needs all five platforms at once.",
       },
       {
-        question: "Who makes the posts and photos?",
+        question: "Who makes the posts? I'm not good at photos.",
         answer:
-          "Our team designs every post and writes the captions. You can send us photos from your shop on WhatsApp, and we turn them into professional posts. You approve everything before it goes live.",
+          "Our team designs every post and writes every caption. Phone photos from your shop are enough — send them on WhatsApp and we turn them into professional creatives. Nothing goes live without your approval.",
       },
       {
         question: "Can you also run paid ads?",
         answer:
-          "Yes. Instagram and Facebook ads are available as an add-on or as part of a custom plan — useful for offers, festival sales, and new launches.",
+          "Yes. Instagram and Facebook ads work well for offers, festival sales, and new launches. They're available as an add-on or inside a custom plan — and we'll tell you plainly if we think your budget is better spent elsewhere first.",
       },
     ],
   },
   "google-business": {
     slug: "google-business",
     title: "Google Business Profile",
+    metaTitle: "Google Business Profile Management in Ahmedabad",
+    metaDescription:
+      "Setup and monthly management of your Google Business Profile — photos, posts, reviews. Our clients hold 4.9–5.0★ ratings and top spots on Google Maps.",
     headline: "Be on Google Maps — Where Nearby Customers Are Searching",
     description:
-      "When someone searches 'medical store near me' or 'CA in Ahmedabad', Google shows a map with 3 businesses on top. Those 3 get the calls. We set up and manage your Google Business Profile — photos, timings, reviews, offers — so your business earns that spot.",
+      "Search 'medical store near me' and look at what Google shows first: a map with three businesses. Those three get the calls; the rest are a scroll away. Getting into that top three is a craft, and it's ours. A bike garage we manage ranks #1 in his area for 'garage near me for bike' and gets 5–10 customers a day from the profile alone. A food outlet we handle in Ghatlodiya holds 4.9★ across 130+ reviews and ranks first for food searches around it. Your shop can earn that spot too.",
     benefits: [
       {
-        title: "Found by Nearby Customers",
+        title: "Found by People Nearby",
         description:
-          "Show up in the top map results when people around you search for what you offer.",
+          "The customers who matter most are the ones ten minutes away. A strong profile puts you in front of them at the exact moment they're searching.",
       },
       {
-        title: "More & Better Reviews",
+        title: "Reviews That Build Themselves",
         description:
-          "We help you get genuine 5-star reviews from happy customers and reply to every review properly.",
+          "We set up a simple habit — a link sent after every happy customer — and the stars add up. We also reply to every review, including the rude ones, properly.",
       },
       {
-        title: "Always Correct Details",
+        title: "Details Always Right",
         description:
-          "Timings, phone number, address, photos — always updated, so customers never get wrong info.",
+          "Wrong timings lose customers silently. We keep hours, phone, photos, and address current so nobody arrives at a closed shutter.",
       },
       {
-        title: "Offers & Updates on Google",
+        title: "Your Offers, on Google Itself",
         description:
-          "We post your offers and news directly on Google — visible to everyone who finds you.",
+          "Festival offers and news posted straight to your profile, where every searcher sees them.",
       },
     ],
     includes: [
-      "New profile creation (or claiming your existing one)",
-      "Complete profile setup — every section filled properly",
-      "Right business categories & keywords",
-      "Professional photo & video uploads",
-      "Ready-made replies for customer reviews",
+      "New profile creation, or claiming the one that already exists",
+      "Every section filled in properly — most profiles are half empty",
+      "The right business categories and keywords",
+      "Professional photo and video uploads",
+      "Ready replies for customer reviews",
       "4 Google posts every month",
-      "Monthly report — searches, calls, direction requests",
+      "A monthly report: searches, calls, direction requests",
     ],
     process: [
-      { step: 1, title: "Setup", description: "We create or claim your profile and get it verified." },
-      { step: 2, title: "Complete", description: "Every detail, photo, and category filled the right way." },
-      { step: 3, title: "Promote", description: "Regular posts and a simple system to collect reviews." },
-      { step: 4, title: "Maintain", description: "We keep it updated and show you the results monthly." },
+      { step: 1, title: "Setup", description: "Create or claim your profile and get it verified with Google." },
+      { step: 2, title: "Complete", description: "Photos, categories, services, timings — every field done right." },
+      { step: 3, title: "Promote", description: "Regular posts, plus a simple system for collecting genuine reviews." },
+      { step: 4, title: "Maintain", description: "We keep it fresh and show you the numbers each month." },
     ],
     faqs: [
       {
         question: "Why does Google Business Profile matter so much?",
         answer:
-          "Nearly half of all Google searches are people looking for something nearby. A complete, active profile means your business shows up — with your phone number one tap away. And it's free marketing.",
+          "Nearly half of all Google searches are someone looking for a business nearby. The profile is free, your phone number sits one tap away, and for most local shops it brings more customers than any other single channel. Our garage client gets 5–10 a day from it.",
       },
       {
         question: "Can you remove bad reviews?",
         answer:
-          "Genuine reviews can't be removed — by anyone who says otherwise, be careful. What we do: help you earn many more positive reviews and reply to negative ones professionally, which customers notice and respect.",
+          "Genuine reviews can't be removed — not by us, not by anyone, whatever they claim on the phone. What actually works: earning enough five-star reviews that one bad one stops mattering, and replying to it calmly, because future customers read your reply more carefully than the complaint.",
       },
       {
         question: "How soon will my business show on Maps?",
         answer:
-          "Once verified, your profile appears within days. Reaching the top 3 map results takes consistent work over a few weeks to months, depending on competition in your area.",
+          "Your profile appears within days of verification. Climbing into the top 3 map results takes consistent work — usually a few weeks to a few months depending on how crowded your area is. Restaurants in a food street take longer than the only hardware store in a society.",
       },
     ],
   },
   "digital-marketing": {
     slug: "digital-marketing",
     title: "Complete Digital Marketing",
+    metaTitle: "Digital Marketing Agency in Ahmedabad, India",
+    metaDescription:
+      "SEO, website, social media, Google Maps, and ads — one team, one plan, one monthly report. Digital marketing built for Indian small businesses.",
     headline: "Everything Online, Handled by One Team",
     description:
-      "Website from one person, posts from another, ads from a third — and nobody talks to each other? We solve that. Our complete plan covers your website, Google ranking, Google Maps, social media, and ads — one team, one plan, one monthly report, one phone number to call.",
+      "Here's a story we hear every week: the website came from one freelancer, the posts from a cousin who's 'good at design', the ads from an agency that stopped picking up calls. Nobody talks to anyone, and the owner coordinates it all. We exist to end that. One team runs your website, Google ranking, Maps profile, social media, and ads under a single plan — so every piece supports the others, and you make one phone call, not five.",
     benefits: [
       {
-        title: "One Team for Everything",
+        title: "One Call Does It All",
         description:
-          "No more coordinating between a website person, a designer, and an ads agency. We handle it all.",
+          "Website issue, new offer to promote, ad budget question — same team, same number, every time.",
       },
       {
-        title: "Everything Works Together",
+        title: "Channels That Help Each Other",
         description:
-          "Your website, Google listing, and social pages support each other — so every rupee works harder.",
+          "The blog feeds your Google ranking, the ranking feeds your Maps profile, the profile feeds your reviews. Run separately, these just coexist; run together, they compound.",
       },
       {
-        title: "Start Small, Grow Big",
+        title: "Start Where Your Budget Is",
         description:
-          "Begin with what your budget allows and add more as results come in.",
+          "Nobody needs everything on day one. We sequence the work so each month's results justify the next month's spend.",
       },
       {
-        title: "One Person Who Knows You",
+        title: "A Manager Who Knows Your Shop",
         description:
-          "A dedicated manager who understands your business and is one call away.",
+          "One dedicated person who remembers your busy season, your margins, and what you tried last year.",
       },
     ],
     includes: [
-      "Google ranking (SEO) & local search work",
-      "Website design & maintenance",
+      "Google ranking (SEO) and local search work",
+      "Website design and maintenance",
       "Instagram, Facebook & LinkedIn management",
       "Google Maps profile management",
-      "Google Ads setup & management",
-      "Email/WhatsApp marketing setup",
-      "Monthly plan & review call",
-      "One simple report for everything",
+      "Google Ads setup and management",
+      "Email / WhatsApp marketing setup",
+      "A monthly plan and review call",
+      "One report that covers everything",
     ],
     process: [
-      { step: 1, title: "Check-Up", description: "We review your entire online presence — the good and the gaps." },
-      { step: 2, title: "Roadmap", description: "A 12-month growth plan, in simple words, with priorities." },
-      { step: 3, title: "Launch", description: "We get everything running — website, Google, social, ads." },
-      { step: 4, title: "Scale", description: "We put more effort into whatever brings you the most customers." },
+      { step: 1, title: "Check-Up", description: "A full review of your online presence — what exists, what's missing, what's broken." },
+      { step: 2, title: "Roadmap", description: "A 12-month plan in plain words, with priorities and costs." },
+      { step: 3, title: "Launch", description: "Website, Google, social, ads — everything goes live in the right order." },
+      { step: 4, title: "Scale", description: "More effort goes wherever the customers are coming from." },
     ],
     faqs: [
       {
         question: "Is this right for a new business?",
         answer:
-          "Yes. For new businesses we set up the basics first — website, Google Maps, social pages — and then grow step by step. You don't need to start with everything at once.",
+          "Yes — in fact starting fresh is easier than untangling five vendors later. For new businesses we set up the foundation first (Google profile, basic site, one social channel) and add the rest as revenue grows. You don't pay for everything on day one.",
       },
       {
         question: "How many months should I commit?",
         answer:
-          "We suggest at least 3 months. Online growth is like a new shop — footfall builds week by week, not overnight. Most clients see clear results within the first 2–3 months.",
+          "Give it at least 3 months. Online growth works like a new shop location — footfall builds week by week. Most of our clients see clear movement inside the first quarter, and the ones who stay a year wonder why they waited so long to start.",
       },
       {
         question: "Can I take just one or two services instead?",
         answer:
-          "Of course. Every service is available separately. The complete plan is simply cheaper and easier than buying services one by one.",
+          "Of course. Every service on this site is available on its own. The combined plan simply costs less than buying pieces separately, and the pieces work better together — but start wherever makes sense for you.",
       },
     ],
   },
   "itr-filing": {
     slug: "itr-filing",
     title: "ITR Filing Services",
+    metaTitle: "ITR Filing Services Online — Salaried & Business",
+    metaDescription:
+      "Expert-checked ITR filing for salaried people, freelancers, and business owners. Share documents on WhatsApp; we file on time and track your refund.",
     headline: "ITR Filed Correctly, On Time — Without the Headache",
     description:
-      "Salary, freelancing, shop income, rent, shares — whatever you earn, we file your Income Tax Return properly and on time. We check every deduction you can legally claim, so you don't pay even one rupee extra tax. Just share your documents on WhatsApp; we handle the rest.",
+      "Every July, the same scramble: hunting for Form 16, guessing which regime saves more, wondering if that one freelance payment needs declaring. Hand it to us instead. Salary, shop income, freelancing, rent, shares — we check every deduction you're legally entitled to, pick the regime that costs you less, and file well before the deadline. Most clients finish the whole thing over WhatsApp without printing a single page.",
     benefits: [
       {
         title: "No Mistakes, No Notices",
         description:
-          "An expert checks everything before filing — so you avoid errors that bring income tax notices.",
+          "A trained eye checks everything before submission. The boring way to file is also the one that never brings a tax notice home.",
       },
       {
-        title: "Save Every Rupee You Can",
+        title: "Every Legal Saving, Claimed",
         description:
-          "80C, HRA, home loan, insurance — we make sure you claim every deduction you're allowed.",
+          "80C, HRA, home loan interest, medical insurance, NPS — people routinely overpay tax simply because nobody looked. We look.",
       },
       {
-        title: "Never Miss the Deadline",
+        title: "Deadlines Are Our Problem Now",
         description:
-          "We remind you, collect documents early, and file before the due date — no late fees.",
+          "We remind you, collect documents early, and file on time. Late fees become a thing that happens to other people.",
       },
       {
-        title: "Help Even After Filing",
+        title: "Support After Filing Too",
         description:
-          "E-verification, refund tracking, and help understanding any letter from the tax department.",
+          "E-verification, refund tracking, and a translator for any letter the department sends you.",
       },
     ],
     includes: [
-      "Choosing the right ITR form for you (ITR-1/2/3/4)",
-      "Checking all income & deductions",
-      "Calculating tax the most beneficial way",
-      "Preparing & filing your return",
+      "The right ITR form for your situation (ITR-1/2/3/4)",
+      "Review of all income and deductions",
+      "Old vs new regime — calculated, not guessed",
+      "Return prepared and filed",
       "E-verification help",
-      "Advance tax guidance (if needed)",
+      "Advance tax guidance if you need it",
       "Help with basic tax department notices",
     ],
     process: [
-      { step: 1, title: "Share", description: "Send PAN, Form 16, and income details — WhatsApp works." },
-      { step: 2, title: "Check", description: "We verify everything and find every saving you can claim." },
-      { step: 3, title: "File", description: "We file your return correctly, well before the deadline." },
-      { step: 4, title: "Done", description: "E-verify, get your acknowledgment, and track your refund." },
+      { step: 1, title: "Share", description: "PAN, Form 16, income details — WhatsApp them over." },
+      { step: 2, title: "Check", description: "We verify everything and find each saving you can claim." },
+      { step: 3, title: "File", description: "Your return goes in, correct and early." },
+      { step: 4, title: "Done", description: "E-verify, collect the acknowledgment, track the refund." },
     ],
     faqs: [
       {
         question: "Who needs to file an ITR?",
         answer:
-          "If your yearly income is above the basic limit, you should file. Even below it, filing helps — for loans, visas, credit cards, and claiming TDS refunds. Salaried, freelancers, shop owners, landlords — we file for all.",
+          "Anyone whose income crosses the basic exemption limit must file. But even below it, filing is worth it: banks ask for ITRs before approving loans, embassies ask before stamping visas, and it's the only way to get your TDS refunded. We file for salaried people, freelancers, shop owners, landlords — everyone.",
       },
       {
         question: "I missed filing last year. Can you help?",
         answer:
-          "Yes. In many cases a belated or updated return can still be filed. Share your details and we'll tell you exactly what's possible and what it will cost.",
+          "Usually, yes — a belated or updated return is possible in many cases. Send us your details and we'll tell you exactly what can still be done, what it costs, and whether any late fee applies. No lecture included.",
       },
       {
         question: "What documents do I need to give?",
         answer:
-          "Usually just PAN, Aadhaar, Form 16 (if salaried), bank details, and proof of investments or expenses you want to claim. We send you a simple checklist — most clients finish everything on WhatsApp.",
+          "For most people: PAN, Aadhaar, Form 16 (if salaried), bank account details, and proofs of investments you want to claim. We send a short checklist, you send photos on WhatsApp, and that's genuinely the whole process for most clients.",
       },
     ],
   },
   "gst-registration": {
     slug: "gst-registration",
     title: "GST Registration & Filing",
+    metaTitle: "GST Registration & Return Filing Services",
+    metaDescription:
+      "New GSTIN without back-and-forth, GSTR-1 & 3B filed on time, due-date reminders, and pending-return cleanup. GST without late fees or tension.",
     headline: "GST Number, Monthly Returns, Zero Late Fees",
     description:
-      "Need a GST number for your new business? Or tired of remembering return dates every month? We handle the complete GST work — registration, monthly/quarterly returns, and reminders — so you never pay a late fee and your input credit never gets stuck.",
+      "GST has a talent for eating a business owner's evenings — portal logins, return dates, invoice matching, and the quiet fear of a late fee. We take the whole thing off your plate: registration done right the first time, GSTR-1 and 3B filed every period, reminders before every date, and your input credit kept clean. You run the shop; we run the portal.",
     benefits: [
       {
-        title: "GST Number, Fast",
+        title: "GSTIN Without the Back-and-Forth",
         description:
-          "We prepare the documents properly the first time, so your GSTIN comes without back-and-forth.",
+          "Applications bounce when documents are half-right. We prepare them properly once, so your number comes through without repeated queries.",
       },
       {
-        title: "Returns Without Errors",
+        title: "Returns That Match",
         description:
-          "Correct GSTR-1 and GSTR-3B filing — no mismatches, no penalties, no blocked input credit.",
+          "Mismatched filings block input credit and invite notices. Ours reconcile — purchase data against sales, every period.",
       },
       {
-        title: "We Remember the Dates",
+        title: "Dates Remembered for You",
         description:
-          "You get a reminder before every due date, and we file on time, every time.",
+          "A reminder lands before every due date, and the return goes in on time. Simple, boring, and worth a lot.",
       },
       {
-        title: "Straight Answers",
+        title: "Questions Answered Straight",
         description:
-          "Billing, input credit, e-way bills — ask us anything, get an answer in simple words.",
+          "Composition or regular? E-way bill needed? Can I claim credit on this? Ask anything — the answer comes in plain words.",
       },
     ],
     includes: [
       "Complete GST registration (new GSTIN)",
-      "Document checklist & preparation",
-      "GSTR-1 & GSTR-3B filing every period",
-      "Quarterly & annual GST support",
-      "Matching your purchase & sales data",
-      "Help clearing old pending returns",
-      "Changes to your GST profile when needed",
+      "Document checklist and preparation",
+      "GSTR-1 and GSTR-3B filed every period",
+      "Quarterly and annual GST support",
+      "Purchase–sales reconciliation",
+      "Clearing of old pending returns",
+      "Amendments to your GST profile when things change",
     ],
     process: [
-      { step: 1, title: "Check", description: "We confirm if you need GST and which scheme suits you." },
-      { step: 2, title: "Register", description: "We prepare documents and get your GST number." },
-      { step: 3, title: "File", description: "Your returns go on time, every month or quarter." },
-      { step: 4, title: "Relax", description: "We track dates, credits, and notices — you run the business." },
+      { step: 1, title: "Check", description: "Do you even need GST? Which scheme fits? We confirm before anything else." },
+      { step: 2, title: "Register", description: "Documents prepared, application filed, GSTIN delivered." },
+      { step: 3, title: "File", description: "Returns go in on schedule, month after month." },
+      { step: 4, title: "Relax", description: "Dates, credits, and notices tracked by us. Evenings returned to you." },
     ],
     faqs: [
       {
         question: "Do I need a GST number?",
         answer:
-          "GST is compulsory once your yearly turnover crosses the limit (₹40 lakh for goods, ₹20 lakh for services in most states), or if you sell on platforms like Amazon/Flipkart, or supply to other states. Not sure? Ask us — the check is free.",
+          "It becomes compulsory once yearly turnover crosses ₹40 lakh for goods or ₹20 lakh for services (lower in some states) — and immediately if you sell on Amazon, Flipkart, or other platforms, or supply to other states. Not sure where you stand? Ask us; checking costs nothing.",
       },
       {
         question: "Do you only register, or also file every month?",
         answer:
-          "Both. Many clients start with registration and then let us handle their monthly or quarterly returns — so they never have to track due dates again.",
+          "Both. Plenty of clients came to us just for registration and stayed for the monthly filing — mostly because they never had to think about a due date again. Take whichever you need.",
       },
       {
         question: "My old returns are pending. Can you fix it?",
         answer:
-          "Yes. We'll check your pending returns, tell you the exact late fees involved, and clear the backlog so your GST number stays active and safe.",
+          "Yes. We'll pull up your account, list exactly what's pending, tell you the real late-fee amount (before you commit to anything), and clear the backlog so your GSTIN stays active. The sooner it's handled, the smaller the damage.",
       },
     ],
   },
   "ca-compliance": {
     slug: "ca-compliance",
     title: "Business CA Services",
+    metaTitle: "CA Services for Small Businesses & Startups",
+    metaDescription:
+      "Business registration, ROC filings, TDS, bookkeeping — a CA-backed team that tracks every due date and explains everything in simple words.",
     headline: "A CA Team for Your Business — On Call, All Year",
     description:
-      "Starting a company? Confused between proprietorship, partnership, and Pvt Ltd? Missing TDS and ROC deadlines? Our CA-backed team handles business registrations, bookkeeping, and all the yearly government filings — and explains everything in language you actually understand.",
+      "Proprietorship or Pvt Ltd? What on earth is an ROC filing? Why did a TDS notice arrive? If running a business has introduced you to a new world of paperwork, you're in the right place. Our CA-backed team registers businesses, keeps the books in order, and files everything the government expects, on time — then explains what was filed and why, in language that doesn't need a law degree.",
     benefits: [
       {
-        title: "One Team, All Paperwork",
+        title: "All the Paperwork, One Team",
         description:
-          "Registrations, filings, bookkeeping, TDS — handled by one team that knows your business.",
+          "Registrations, yearly filings, TDS, bookkeeping — handled together by people who know your business, instead of scattered across offices.",
       },
       {
-        title: "No Missed Deadlines",
+        title: "A Calendar That Never Forgets",
         description:
-          "We maintain your compliance calendar and file everything on time — no penalties, no surprises.",
+          "Every due date for your business type, tracked and filed on schedule. Penalties mostly exist for people without a calendar.",
       },
       {
-        title: "Simple Explanations",
+        title: "Plain-Language Answers",
         description:
-          "We tell you what's needed and why, in plain words — not in legal language.",
+          "You'll always know what's being filed, why it's needed, and what it costs. No mystification, no 'sir it is compulsory' without an explanation.",
       },
       {
-        title: "Grows With You",
+        title: "Support That Scales With You",
         description:
-          "From a one-person shop to a Pvt Ltd company — our support grows as your business grows.",
+          "Start as a one-person shop, grow into a Pvt Ltd — the same team carries you through each stage.",
       },
     ],
     includes: [
-      "Business registration advice (proprietorship / firm / Pvt Ltd)",
-      "Company & LLP yearly filings (ROC)",
-      "Bookkeeping & accounts coordination",
-      "TDS deduction & return support",
+      "Advice on business structure (proprietorship / firm / LLP / Pvt Ltd)",
+      "Company and LLP yearly filings (ROC)",
+      "Bookkeeping and accounts coordination",
+      "TDS deduction and return support",
       "Year-end tax planning",
-      "All documents organised & tracked",
+      "Documents organised and tracked",
       "Support for routine government notices",
     ],
     process: [
-      { step: 1, title: "Review", description: "We understand your business type and what filings apply to you." },
-      { step: 2, title: "Calendar", description: "You get a clear list of every due date for the year." },
-      { step: 3, title: "File", description: "We complete each filing on time and keep records safely." },
-      { step: 4, title: "Advise", description: "Regular check-ins so your business stays clean and ready to grow." },
+      { step: 1, title: "Review", description: "We map your business type to exactly which filings apply — no more, no less." },
+      { step: 2, title: "Calendar", description: "You get a clear list of every due date for the year ahead." },
+      { step: 3, title: "File", description: "Each filing completed on time, each record stored safely." },
+      { step: 4, title: "Advise", description: "Regular check-ins keep the business clean and ready to grow." },
     ],
     faqs: [
       {
         question: "Is this only for registered companies?",
         answer:
-          "No. We support everyone — sole proprietors, partnerships, LLPs, and Pvt Ltd companies. The filings differ, but the peace of mind is the same.",
+          "Not at all. Proprietors, partnerships, LLPs, Pvt Ltd companies — each has its own set of filings, and we handle all of them. If you're a proprietor, there's often less to do than you fear; we'll tell you honestly what applies and what doesn't.",
       },
       {
-        question: "Can you handle my monthly compliance regularly?",
+        question: "Can you handle my compliance regularly, not just once?",
         answer:
-          "Yes. Most clients take a yearly support plan — we track every due date, do the filings, and send you a simple status update each month.",
+          "That's actually how most clients use us — a yearly support plan where we track every date, do every filing, and send a short status update each month. One less department in your head.",
       },
       {
         question: "I'm starting a new business. Can you set everything up?",
         answer:
-          "Yes — this is the best time to talk to us. We'll suggest the right business structure for your plans and budget, complete the registrations, and set up GST and accounting from day one.",
+          "Yes, and talking to us before registering can save you real money — the right structure depends on your plans, partners, and tax situation, and changing it later is a headache. We'll recommend one, register it, and set up GST and accounting from day one.",
       },
     ],
   },

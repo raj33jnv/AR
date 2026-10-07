@@ -6,7 +6,7 @@ import CTABanner from "@/components/CTABanner";
 import SectionHeading from "@/components/SectionHeading";
 import { Breadcrumb } from "@/components/SectionHeading";
 import { JsonLd } from "@/components/JsonLd";
-import { getServiceSchema, getFAQSchema } from "@/lib/seo";
+import { getServiceSchema, getFAQSchema, getBreadcrumbSchema, pageMetadata } from "@/lib/seo";
 import { SERVICE_DETAILS } from "@/lib/services-data";
 import { CONTACT, getEmailComposeUrl } from "@/lib/constants";
 
@@ -33,10 +33,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const service = SERVICE_DETAILS[slug];
   if (!service) return {};
-  return {
-    title: service.title,
-    description: service.description,
-  };
+  return pageMetadata({
+    title: service.metaTitle,
+    description: service.metaDescription,
+    path: `/services/${slug}`,
+  });
 }
 
 export default async function ServiceDetailPage({ params }: Props) {
@@ -46,7 +47,16 @@ export default async function ServiceDetailPage({ params }: Props) {
 
   return (
     <>
-      <JsonLd data={[getServiceSchema(service.title, service.description), getFAQSchema(service.faqs)]} />
+      <JsonLd
+        data={[
+          getServiceSchema(service.title, service.description),
+          getFAQSchema(service.faqs),
+          getBreadcrumbSchema([
+            { name: "Services", path: "/services" },
+            { name: service.title, path: `/services/${slug}` },
+          ]),
+        ]}
+      />
       <Hero
         headline={service.headline}
         subtext={service.description}

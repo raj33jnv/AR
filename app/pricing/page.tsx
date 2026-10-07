@@ -5,12 +5,14 @@ import PricingCard from "@/components/PricingCard";
 import FAQ from "@/components/FAQ";
 import SectionHeading from "@/components/SectionHeading";
 import { PRICING_TIERS, CONTACT, getEmailComposeUrl } from "@/lib/constants";
+import { pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Pricing",
+export const metadata: Metadata = pageMetadata({
+  title: "Pricing — Plans from ₹11,999/Year",
   description:
-    "Simple pricing for Indian businesses — Starter and Growth yearly plans, plus fully custom plans. Get a quotation on WhatsApp or email.",
-};
+    "Clear yearly plans for Indian businesses: Starter ₹11,999, Growth ₹24,999, or a custom plan built around your requirement. Proper bills, instalments available.",
+  path: "/pricing",
+});
 
 const PRICING_FAQS = [
   {

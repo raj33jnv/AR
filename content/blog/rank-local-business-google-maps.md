@@ -1,84 +1,59 @@
 ---
 title: "How to Rank Your Local Business on Google Maps"
-description: "A practical guide for Indian small businesses to appear in Google's local pack and attract nearby customers."
+description: "A practical guide for Indian small businesses to appear in Google's local pack — written from real client work, not theory."
 date: "2026-02-15"
 category: "Local Business"
 readTime: "6 min read"
 ---
 
-Google Maps is where your local customers are searching. If your business isn't showing up in the local pack — those top 3 results with a map — you're losing customers to competitors every day.
+One of our clients runs a small two-wheeler garage in Ahmedabad. One shop, no big board, no franchise behind him. In his area there are service centres three times his size. Today, when someone nearby searches "garage near me for bike", his shop comes up first — above all of them — and he gets 5 to 10 customers a day from that listing alone.
 
-## Why Google Maps Matters for Local Businesses
+Nothing about that was luck. Google Maps rankings follow a method, and the method is learnable. Here is the one we actually use.
 
-In India, mobile search dominates. When someone searches "best restaurant near me" or "dentist in Mumbai," Google shows a map with local businesses. **46% of all Google searches have local intent.** That means nearly half of all searches are people looking for businesses like yours nearby.
+## Why the map pack decides who gets the call
 
-## Step 1: Claim and Verify Your Google Business Profile
+When someone searches "dentist in Maninagar" or "tiffin service near me", Google shows a map with three businesses before anything else. Most people call one of those three and never scroll further. If you're fourth, you might as well be fortieth.
 
-If you haven't already:
+And these aren't casual browsers. Someone searching "near me" at 7 pm wants to buy tonight. That's why a map ranking is worth more to a local shop than almost any other kind of visibility.
 
-1. Go to [Google Business Profile](https://business.google.com)
-2. Search for your business or add it
-3. Verify via phone, email, or postcard
+## Step 1: Claim the profile (half of you already have one)
 
-Verification is essential — unverified profiles don't appear in search results.
+Google often creates listings automatically from directory data. So first search your own business name on Maps. If a listing exists, claim it at [business.google.com](https://business.google.com) rather than creating a duplicate — duplicates confuse Google and split your reviews.
 
-## Step 2: Complete Every Field
+Then verify. Phone and video verification are instant when offered; the postcard route takes a week or two. Until this is done, nothing else matters — unverified profiles simply don't rank.
 
-Google rewards complete profiles. Fill in:
+## Step 2: Fill in everything. Yes, everything.
 
-- **Business name** (exact legal name, no keyword stuffing)
-- **Address** and service area
-- **Phone number** (local Indian number)
-- **Website URL**
-- **Business hours** (including holidays)
-- **Categories** (choose the most specific primary category)
-- **Business description** (750 characters, include location and services)
-- **Photos** (at least 10 — exterior, interior, team, products)
+Open any profile that ranks well and you'll notice it's *complete*. Most profiles we audit are about half filled. Go through each field:
 
-## Step 3: Get Reviews Consistently
+- **Name** — your actual business name. Resist stuffing keywords into it ("Raj Electronics Best AC Repair Mumbai" gets listings suspended).
+- **Primary category** — the single most specific one. "Two Wheeler Repair Shop" beats "Repair Shop".
+- **Hours** — including festival days. A customer who arrives at a closed shop because your profile lied will remember it.
+- **Description** — 750 characters about what you do and the areas you serve, written like a human.
+- **Photos** — at least ten real ones. Shopfront, interior, your work, your team. Phone photos are fine; stock photos fool nobody, including Google.
 
-Reviews are the #1 local ranking factor. Aim for:
+## Step 3: Reviews — the part most owners do wrong
 
-- Ask happy customers after every transaction
-- Send a direct Google review link via WhatsApp or SMS
-- Respond to every review — positive and negative
-- Never buy fake reviews (Google will penalize you)
+Reviews are the strongest ranking lever you control, and the habit matters more than the count. What works for our clients:
 
-## Step 4: Post Regular Google Updates
+1. Ask at the moment the customer is happiest — bike just serviced, bill just paid.
+2. Make it effortless: WhatsApp them your direct review link. Nobody types your shop name into Google to find the review button.
+3. Reply to every single review. The reply is read by the *next* hundred customers, not the one who wrote it.
 
-Google Business Posts keep your profile active. Share:
+Our garage client sits at a 5.0 rating not because every customer was ecstatic, but because every happy one was asked. And no, you cannot pay to remove a bad review — anyone selling that service is lying to you. Bury it under genuine five-stars instead.
 
-- Weekly offers and promotions
-- New products or services
-- Festival season specials (Diwali, Holi, etc.)
-- Behind-the-scenes content
+## Step 4: Keep the profile alive
 
-Post at least once a week for best results.
+Google notices activity. A post a week — an offer, a new product, a Diwali greeting — tells the algorithm the business is open and trading. It takes ten minutes and most of your competitors won't bother, which is exactly why it works.
 
-## Step 5: Build Local Citations
+## Step 5: Make your other listings agree
 
-Ensure your business name, address, and phone (NAP) are consistent across:
+Google cross-checks your name, address, and phone number against Justdial, your Facebook page, your website, and every other place you're listed. If your old shop address is still floating around on some directory from 2019, fix it. Inconsistency reads as unreliability.
 
-- Justdial, Sulekha, IndiaMART
-- Facebook and Instagram business pages
-- Local directory listings
+## How long does it take?
 
-Inconsistent NAP information confuses Google and hurts rankings.
+Honestly: a few weeks to a few months, depending on your area. A food outlet we manage in Ghatlodiya — crowded food market, heavy competition — took steady work to reach the top for its area searches, and now holds a 4.9★ rating across 130+ reviews. The garage, in a less crowded niche, moved faster. Either way, the shops that win are the ones that keep at it after week two.
 
-## Step 6: Optimize Your Website for Local SEO
+## If you'd rather hand it over
 
-Your website should include:
-
-- City and neighborhood names in title tags and content
-- A dedicated location/contact page
-- Embedded Google Map
-- LocalBusiness schema markup
-- Mobile-friendly design (critical in India)
-
-## How Long Does It Take?
-
-Most businesses see improvements within **4–8 weeks** of consistent optimization. Competitive cities like Mumbai and Delhi may take longer.
-
-## Need Help?
-
-At AshvaGrow, we specialise in local SEO and Google Business Profile optimization for Indian businesses. [Contact us](/contact) for a free consultation.
+This is literally our day job. We set up, verify, and manage Google Business Profiles for shops, clinics, and restaurants — the two examples above are [real clients you can read about](/portfolio). [Talk to us](/contact) if you want the same done for your business.

@@ -4,7 +4,9 @@ import Link from "next/link";
 import { PageHeader } from "@/components/SectionHeading";
 import { Breadcrumb } from "@/components/SectionHeading";
 import CTABanner from "@/components/CTABanner";
+import { JsonLd } from "@/components/JsonLd";
 import { CASE_STUDIES, getCaseStudy } from "@/lib/portfolio-data";
+import { getBreadcrumbSchema, pageMetadata } from "@/lib/seo";
 
 type Props = {
   params: Promise<{ slug: string }>;
@@ -18,10 +20,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const study = getCaseStudy(slug);
   if (!study) return {};
-  return {
-    title: study.title,
+  return pageMetadata({
+    title: `${study.client} — Case Study`,
     description: study.summary,
-  };
+    path: `/portfolio/${slug}`,
+  });
 }
 
 export default async function CaseStudyPage({ params }: Props) {
@@ -31,6 +34,12 @@ export default async function CaseStudyPage({ params }: Props) {
 
   return (
     <>
+      <JsonLd
+        data={getBreadcrumbSchema([
+          { name: "Portfolio", path: "/portfolio" },
+          { name: study.client, path: `/portfolio/${slug}` },
+        ])}
+      />
       <PageHeader eyebrow={study.industry} title={study.title} description={study.summary} />
 
       <section className="section-padding">

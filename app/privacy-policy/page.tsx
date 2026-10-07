@@ -1,11 +1,13 @@
 import type { Metadata } from "next";
 import { PageHeader } from "@/components/SectionHeading";
 import { CONTACT, SITE } from "@/lib/constants";
+import { pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Privacy Policy",
   description: "How AshvaGrow collects, uses, and protects your personal information.",
-};
+  path: "/privacy-policy",
+});
 
 const SECTIONS = [
   {

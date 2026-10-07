@@ -3,13 +3,15 @@ import { PageHeader } from "@/components/SectionHeading";
 import ContactForm from "@/components/ContactForm";
 import Reveal from "@/components/Reveal";
 import { CONTACT, getEmailComposeUrl } from "@/lib/constants";
+import { pageMetadata } from "@/lib/seo";
 import { PhoneIcon, MailIcon, MapPinIcon, ClockIcon, GlobeIcon, WhatsAppIcon } from "@/components/icons";
 
-export const metadata: Metadata = {
-  title: "Contact Us",
+export const metadata: Metadata = pageMetadata({
+  title: "Contact Us — Free Consultation",
   description:
-    "Get in touch with AshvaGrow for a free consultation. Call, WhatsApp, email, or fill out our contact form.",
-};
+    "Call +91 89051 96137, WhatsApp us, or send a message. We reply the same day (Mon–Sat). Free consultation for your business — honest advice, no pressure.",
+  path: "/contact",
+});
 
 export default function ContactPage() {
   return (

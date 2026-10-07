@@ -5,7 +5,9 @@ import { PageHeader } from "@/components/SectionHeading";
 import { Breadcrumb } from "@/components/SectionHeading";
 import MarkdownContent from "@/components/MarkdownContent";
 import CTABanner from "@/components/CTABanner";
+import { JsonLd } from "@/components/JsonLd";
 import { getAllSlugs, getPostBySlug } from "@/lib/blog";
+import { getBlogPostingSchema, getBreadcrumbSchema, pageMetadata } from "@/lib/seo";
 
 type Props = {
   params: Promise<{ slug: string }>;
@@ -19,10 +21,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const post = getPostBySlug(slug);
   if (!post) return {};
-  return {
+  return pageMetadata({
     title: post.title,
     description: post.description,
-  };
+    path: `/blog/${slug}`,
+    ogType: "article",
+  });
 }
 
 export default async function BlogPostPage({ params }: Props) {
@@ -32,6 +36,15 @@ export default async function BlogPostPage({ params }: Props) {
 
   return (
     <>
+      <JsonLd
+        data={[
+          getBlogPostingSchema(post),
+          getBreadcrumbSchema([
+            { name: "Blog", path: "/blog" },
+            { name: post.title, path: `/blog/${slug}` },
+          ]),
+        ]}
+      />
       <PageHeader eyebrow={post.category} title={post.title} description={post.description} />
 
       <article className="pb-16 pt-10">

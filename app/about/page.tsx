@@ -6,12 +6,14 @@ import SectionHeading from "@/components/SectionHeading";
 import Reveal, { StaggerContainer, StaggerItem } from "@/components/Reveal";
 import { FEATURE_ICONS, CheckIcon } from "@/components/icons";
 import { TEAM, VALUES, CONTACT, SITE } from "@/lib/constants";
+import { pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "About Us",
+export const metadata: Metadata = pageMetadata({
+  title: "About AshvaGrow — Marketing & CA Team in Ahmedabad",
   description:
-    "Learn about AshvaGrow — a digital growth and compliance partner helping Indian businesses with SEO, websites, social media, ITR, GST, and CA services.",
-};
+    "Ashva means horse in Sanskrit — strength, speed, loyal partnership. Meet the Ahmedabad team helping Indian businesses win customers online and stay compliant on paper.",
+  path: "/about",
+});
 
 export default function AboutPage() {
   return (

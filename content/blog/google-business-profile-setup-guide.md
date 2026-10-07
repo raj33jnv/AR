@@ -1,102 +1,77 @@
 ---
 title: "Google Business Profile Setup Guide for Beginners"
-description: "Step-by-step instructions to create, verify, and optimize your Google Business Profile for maximum local visibility."
+description: "Step-by-step instructions to create, verify, and optimize your Google Business Profile — with the mistakes we see shop owners make most often."
 date: "2025-12-18"
 category: "Local Business"
 readTime: "6 min read"
 ---
 
-Your Google Business Profile (formerly Google My Business) is often the first thing potential customers see when they search for your business. This guide walks you through setup and optimization from scratch.
+We audit a lot of Google Business Profiles, and most of them have the same problem: they were set up in twenty minutes two years ago and never touched again. Half the fields empty, three blurry photos, one unanswered review from an angry uncle.
+
+That's actually good news for you — because the bar is low, a properly built profile stands out fast. Here's the full setup, the way we do it for clients.
 
 ## What is a Google Business Profile?
 
-It's a free listing that appears on Google Search and Google Maps. It shows your business name, address, phone, hours, photos, reviews, and posts — all in one place.
+It's the free listing that appears when people find your business on Google Search and Maps — name, address, phone, timings, photos, reviews, posts, all in one card. For a local business in India, it's usually the single most valuable thing you can own online. More than your website, honestly, at least in the beginning.
 
-For local businesses in India, this is arguably the most important online asset you can have.
+## Step 1: Create (or find) your profile
 
-## Step 1: Create Your Profile
+Before creating anything, search your business name on Google Maps. Listings often already exist — built from directory data — and claiming the existing one keeps any reviews it has collected.
 
-1. Visit [business.google.com](https://business.google.com)
-2. Sign in with your Google account
-3. Click "Add your business to Google"
-4. Enter your business name
-5. Choose your business category (be specific — "Indian Restaurant" not just "Restaurant")
-6. Add your location or service area
-7. Enter phone number and website
+If nothing exists:
 
-## Step 2: Verify Your Business
+1. Go to [business.google.com](https://business.google.com)
+2. Sign in with the Google account you want to own this (use the business's account, not an employee's personal one — we've seen owners locked out when staff left)
+3. Add your business name
+4. Pick the most specific category you can — "Gujarati Thali Restaurant" over "Restaurant"
+5. Add your location or the areas you serve
+6. Enter phone number and website
 
-Google needs to confirm you own the business. Verification methods:
+## Step 2: Verify it
 
-- **Phone call or SMS** — Instant verification code
-- **Email** — If available for your business
-- **Postcard** — Mailed to your business address (5–14 days)
+Google needs proof the business is yours. Depending on your category you'll be offered a phone call, SMS, email, a video call where you show your shop, or a postcard to your address (that one takes 5–14 days). Take whichever instant option appears.
 
-Until verified, your profile won't appear in search results.
+Until verification is done, your profile is invisible. Don't skip ahead.
 
-## Step 3: Optimize Your Profile
+## Step 3: Fill in every field
 
-### Business Description
-Write a compelling 750-character description including:
-- What you do
-- Where you serve
-- What makes you different
-- Key services or products
+This is where profiles are won. Work through all of it:
 
-### Photos
-Upload at least:
-- 3 exterior photos
-- 3 interior photos
-- 3 product/service photos
-- 1 team photo
-- Logo
+**Description.** You get 750 characters. Say what you sell, which areas you serve, and what's different about you — in normal language, the way you'd explain it to a customer at the counter.
 
-Businesses with photos get **42% more direction requests** on Maps.
+**Photos.** Minimum ten: your shopfront (so people recognise it from the road), the interior, your products or work, your team. Take them on a phone in daylight; they'll be better than stock images in every way that matters. Profiles with real photos get dramatically more direction requests.
 
-### Services & Products
-List all your services with descriptions and prices where applicable. This helps Google match you to relevant searches.
+**Services and products.** List them with prices where you can. Google matches searches against this list, so every service you leave out is a search you won't appear for.
 
-### Business Hours
-Set accurate hours including special hours for holidays and festivals. Wrong hours frustrate customers and hurt rankings.
+**Hours.** Including Sundays and festivals. Wrong hours are the fastest way to earn a one-star review.
 
-## Step 4: Start Collecting Reviews
+## Step 4: Start collecting reviews
 
-Reviews are critical for local rankings. Strategies:
+Reviews decide local rankings more than anything else you control. The routine that works:
 
-1. Ask in person after a positive experience
-2. Send a direct review link via WhatsApp
-3. Include review link in email signatures
-4. Add QR code at your counter linking to review page
+1. Ask right after a good interaction, in person
+2. Send your direct review link on WhatsApp — make leaving a review a ten-second job
+3. Put a QR code at the counter if you get walk-ins
+4. Reply to every review, good and bad
 
-**Never offer incentives for reviews** — this violates Google's guidelines.
+One rule: never pay for reviews or offer discounts for them. Google catches it, and the penalty hurts far more than the reviews helped.
 
-## Step 5: Post Regular Updates
+## Step 5: Post something weekly
 
-Use Google Posts to share:
-- Offers and discounts
-- New products or menu items
-- Events and festivals
-- Tips and educational content
+Google Posts expire after seven days, which tells you how Google wants you to use them: regularly. An offer, a new arrival, a festive greeting — ten minutes a week keeps the profile looking alive, and live profiles rank better than dormant ones.
 
-Posts expire after 7 days, so post weekly.
+## Mistakes we keep seeing
 
-## Common Mistakes to Avoid
+- Keywords stuffed into the business name ("Best Pizza Restaurant Mumbai" is a suspension waiting to happen)
+- Duplicate listings splitting reviews between them
+- Reviews ignored for months — especially the negative ones, which are precisely the ones future customers read
+- Profiles listing a virtual office where no customer can actually go
+- Timings never updated after the shop changed them
 
-- **Keyword stuffing** in business name (e.g., "Best Pizza Restaurant Mumbai" instead of "Joe's Pizza")
-- **Using a virtual office address** if you don't serve customers there
-- **Ignoring reviews** — respond to all of them
-- **Duplicate listings** — merge or remove duplicates
-- **Outdated information** — keep hours and contact details current
+## How to know it's working
 
-## Measuring Success
+Open your profile's insights once a month. Look at how many people saw you, what they searched to find you, and — the numbers that pay rent — how many called, asked for directions, or clicked your website. Those three actions are the whole point.
 
-Check your Google Business insights monthly:
+## Want it done for you?
 
-- **Views** — How many people saw your profile
-- **Searches** — What queries found your business
-- **Actions** — Website clicks, calls, direction requests
-- **Photos** — Views compared to competitors
-
-## Get Professional Help
-
-Setting up a Google Business Profile is free, but optimizing it for maximum visibility takes expertise. AshvaGrow specializes in Google Business Profile setup and management for Indian businesses. [Learn more](/services/google-business) or [contact us](/contact).
+Setting up is free; doing it well takes time and repetition. We manage profiles for garages, restaurants, and shops here in Ahmedabad — some of them [rank first in their area](/portfolio) for the searches that matter. [See the service](/services/google-business) or [get in touch](/contact).

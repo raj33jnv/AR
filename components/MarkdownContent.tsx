@@ -1,8 +1,11 @@
 function renderInline(text: string) {
-  const parts = text.split(/(\*\*[^*]+\*\*|\[[^\]]+\]\([^)]+\))/g);
+  const parts = text.split(/(\*\*[^*]+\*\*|\*[^*]+\*|\[[^\]]+\]\([^)]+\))/g);
   return parts.map((part, i) => {
     if (part.startsWith("**") && part.endsWith("**")) {
       return <strong key={i}>{part.slice(2, -2)}</strong>;
+    }
+    if (part.startsWith("*") && part.endsWith("*") && part.length > 2) {
+      return <em key={i}>{part.slice(1, -1)}</em>;
     }
     const linkMatch = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
     if (linkMatch) {
@@ -44,12 +47,27 @@ export default function MarkdownContent({ content }: { content: string }) {
         items.push(lines[i].slice(2));
         i++;
       }
+      const isChecklist = items.every((item) => item.startsWith("[ ] "));
       elements.push(
-        <ul key={key++} className="my-4 list-disc space-y-2 pl-6 text-muted">
-          {items.map((item) => (
-            <li key={item}>{renderInline(item)}</li>
-          ))}
-        </ul>
+        isChecklist ? (
+          <ul key={key++} className="my-4 space-y-2.5 text-muted">
+            {items.map((item) => (
+              <li key={item} className="flex items-start gap-3">
+                <span
+                  aria-hidden
+                  className="mt-1 h-4 w-4 flex-shrink-0 rounded border-2 border-accent/40"
+                />
+                <span>{renderInline(item.slice(4))}</span>
+              </li>
+            ))}
+          </ul>
+        ) : (
+          <ul key={key++} className="my-4 list-disc space-y-2 pl-6 text-muted">
+            {items.map((item) => (
+              <li key={item}>{renderInline(item)}</li>
+            ))}
+          </ul>
+        )
       );
       continue;
     } else if (line.startsWith("|")) {
